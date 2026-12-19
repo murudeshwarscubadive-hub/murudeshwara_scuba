@@ -109,3 +109,40 @@
   - **Phone numbers (`+91 73491 42750` & `+91 74063 29777`):** Untouched per Step 4 (`6` and `36` hits logged in `phone-numbers-report.md`).
   - **3 false positives & 1 third-party line in Part C:** `src/app/page.tsx:286`, `src/data/posts.ts:1488`, `src/data/posts.ts:1520` (`"book Murudeshwar"`), and `src/data/posts.ts:200` (`"Confirm the latest package information directly with the operator"`) preserved untouched per Step 3.
   - **`netrani_scuba_dive` folder:** Untouched throughout this task.
+
+
+---
+
+## Phase 3 — Postbuild Guard, Final Cleanup, Destination Check & Commit
+
+### 1. Files Changed or Added in This Phase (`murudeshwara_scuba`, branch `prep-merge`)
+
+| File | Step(s) | Summary |
+| :--- | :--- | :--- |
+| `package.json` | Step 1 | Removed `"prebuild"` and added `"postbuild": "node scripts/check-placeholders.mjs"`. |
+| `scripts/check-placeholders.mjs` | Step 1 | Updated guard to fail with exit code `1` if `.next` does not exist or `.next/server/app` has 0 `.html` pages. |
+| `src/data/posts.ts` | Steps 2, 3 | Rewrote all `10` remaining `"1,999"` lines and all `30` `"netraniscubadive"` links/mentions to point internally on `Murudeshwar Scuba Dive`. |
+| `price-final-report.md` | Step 2 | Added full 2-line context, before, and after log for all `10` cleaned `"1,999"` lines. |
+| `old-domain-references.md` | Step 3 | Added log of all `30` `"netraniscubadive"` replacements in `src/data/posts.ts` (`0` in other files). |
+| `src/app/sitemap.ts` | Step 4 | Added `{ route: "/scuba-diving-murudeshwar", priority: 0.9, changeFrequency: "weekly" }` so all live redirect destinations appear in `sitemap.xml`. |
+| `destination-check.md` | Step 4 | Recorded destination verification table for all `67` rows of `netrani_scuba_dive/redirect-map.csv` (`0` remaining failures). |
+| `src/app/bulk-scuba-booking/page.tsx` | Step 5 | Shortened meta description from `182` chars to `154` chars (`<= 160`). |
+| `src/app/intro-scuba-diving/page.tsx` | Step 5 | Shortened meta description from `177` chars to `150` chars (`<= 160`). |
+
+---
+
+### 2. Final Verification Summary
+
+- **Step 1 Guard Test Results:**
+  - **Failure Proof (`{{CONFIRM_TEST}}` in `src/app/contact/page.tsx:288`):** `npm run build` exited with code **`1`** at `postbuild`, flagging 5 built files (`.next/server/app/contact.html`, `contact.rsc`, `contact.segments/contact/__PAGE__.segment.rsc`, `contact.segments/_full.segment.rsc`, and `.next/server/chunks/ssr/[root-of-the-server]__0hjflaw._.js`).
+  - **Passing Proof (after test text removal & final Step 6 build):** `npm run build` exited with code **`0`** (`67/67` static pages) and `postbuild` reported: `OK: Scanned 610 built files (64 HTML pages) in .next; no {{CONFIRM or {{INSTRUCTOR placeholders found.`
+- **Remaining `"1,999"` Count:** **`0`** (verified after Step 2 across `src/` and `public/llms*.txt`).
+- **Remaining `"netraniscubadive"` Count:** **`0`** (verified after Step 3 across `src/` and `public/llms*.txt`).
+- **Destination Failures Out of 67:** **`1` initial failure** (`/scuba-diving-murudeshwar` missing from `src/app/sitemap.ts`), fixed and rebuilt; **`0 / 67` remaining failures**.
+- **Meta & Canonical Fixes:** **`2` meta description length fixes** (`/bulk-scuba-booking`: `182` -> `154` chars; `/intro-scuba-diving`: `177` -> `150` chars); **`0` canonical fixes** needed across the 7 checked pages (`/bulk-scuba-booking`, `/team`, `/contact`, `/netrani-scuba-diving`, `/scuba-diving-murudeshwar`, `/intro-scuba-diving`, `/`).
+- **Commit Hash (`prep-merge`):** `935efcedfb18037b90b728fb52c0e452de8fcfff` (`935efce`) — commit message `"Prepare main site for merge: facts, prices, voice, guard"` (`28 files changed, 1961 insertions(+), 674 deletions(-)`). Not pushed, not merged.
+  - *Note:* This Phase 3 section was appended after creating commit `935efce` so the final commit hash could be recorded here; `prep-merge-log.md` therefore holds this uncommitted post-commit log entry in the working tree.
+- **Items Skipped & Why:**
+  - `next.config.ts` existing redirect rules left untouched.
+  - `/intro-scuba-diving` still issues a server-side `redirect("/#packages")` (`metaRedir=true`, `h1Count=0`, excluded from `sitemap.xml`), preserved intentionally per earlier approval; its metadata description (`150` chars) and canonical URL remain valid.
+  - `netrani_scuba_dive` folder was not modified (`redirect-map.csv` was read-only input for Step 4).
