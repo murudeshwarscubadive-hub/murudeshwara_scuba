@@ -98,7 +98,7 @@ export default function Home() {
     },
     {
       q: "How deep do you go during scuba diving at Netrani Island?",
-      a: "Introductory Discover Scuba Diving (DSD) sessions reach a safe, comfortable depth between 5 and 12 metres (Intro Try Dives reach 5–8 metres; Full Netrani and Extended Dives reach up to 12 metres). At this depth, natural sunlight illuminates coral reefs and marine life brightly with minimal water pressure. Advanced certified divers can explore deeper drop-offs down to 18–30 metres.",
+      a: "Introductory Discover Scuba Diving (DSD) sessions reach a safe, comfortable depth between 5 and 12 metres (Intro Try Dives reach 5–8 metres; Full Netrani and Extended Dives reach up to 12 metres). At this 12-metre maximum depth, natural sunlight illuminates coral reefs and marine life brightly with minimal water pressure.",
       link: "/netrani-scuba-diving",
       linkText: "Explore Dive Sites & Depths ->",
     },
@@ -122,7 +122,7 @@ export default function Home() {
     },
     {
       q: "How can I connect with your direct Murudeshwar dive coordinators?",
-      a: "You can reach our Murudeshwar booking desk directly at +91 78299 75777 or message us on WhatsApp (+91 74063 29777). Our coordinators are local divers who provide immediate slot confirmations, boat reporting locations, and live sea condition reports.",
+      a: "You can reach our Murudeshwar dive team directly at +91 78299 75777 or message us on WhatsApp (+91 74063 29777). Our coordinators are local divers who provide immediate slot confirmations, boat reporting locations, and live sea condition reports.",
       link: "/contact",
       linkText: "Visit Contact & Reporting Desk ->",
     },
@@ -978,7 +978,7 @@ export default function Home() {
                 Three Steps to Verify Your Dive Booking
               </h3>
               <p className="text-sm md:text-base text-gray-400 leading-relaxed font-medium">
-                Before paying any advance deposit, verify your operator&apos;s direct contact, review authentic underwater photography, and confirm instructor allocation for total peace of mind.
+                Before paying any advance deposit, contact us directly to confirm your slot, review our underwater photography, and verify your 1:1 instructor allocation for total peace of mind.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
@@ -1005,7 +1005,7 @@ export default function Home() {
                   Speak with our Harbor Coordinator
                 </h4>
                 <p className="text-xs leading-relaxed text-gray-400 mb-5 font-medium">
-                  Contact our direct booking desk to confirm daily seat availability, reporting location, and real-time sea conditions.
+                  Contact our team directly to confirm daily seat availability, reporting location, and real-time sea conditions.
                 </p>
                 <Link
                   className="text-xs font-bold uppercase tracking-widest text-[#00D4FF] hover:text-white transition-colors"
@@ -1745,7 +1745,7 @@ export default function Home() {
         <div className="px-5 py-3 flex items-center justify-between gap-3">
           <div className="flex flex-col leading-tight">
             <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#00D4FF]">
-              Direct Booking Desk
+              Contact Us Directly
             </span>
             <span className="text-xs font-bold text-gray-200">+91 78299 75777</span>
           </div>

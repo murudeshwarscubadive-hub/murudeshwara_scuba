@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { businessFacts } from "@/data/business-facts";
 
 export const metadata: Metadata = {
   title: "Meet the Team: PADI Certified Instructors & Guides",
@@ -107,6 +109,11 @@ export default function Team() {
     }
   ];
 
+  const leadInstructor = businessFacts.leadInstructor;
+  const hasLeadInstructorFacts = Boolean(
+    leadInstructor?.name || leadInstructor?.certification || leadInstructor?.experienceYears
+  );
+
   return (
     <main className="min-h-screen bg-[#00111F] text-white font-sans overflow-x-hidden pt-28">
       <script
@@ -130,7 +137,7 @@ export default function Team() {
         </div>
       </section>
 
-      <section className="pb-24 px-6 relative z-10">
+      <section className="pb-16 px-6 relative z-10">
         <div className="max-w-5xl mx-auto grid gap-8 md:grid-cols-3">
           {members.map((m, idx) => (
             <div
@@ -146,7 +153,7 @@ export default function Team() {
                   <span className="text-[10px] font-bold uppercase tracking-widest text-[#00D4FF] font-display">
                     {m.role}
                   </span>
-                  <h3 className="text-xl font-bold text-white font-display">{m.name}</h3>
+                  <h2 className="text-xl font-bold text-white font-display">{m.name}</h2>
                   <p className="text-gray-400 text-xs leading-relaxed font-medium">
                     {m.desc}
                   </p>
@@ -154,6 +161,98 @@ export default function Team() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="pb-24 px-6 relative z-10">
+        <div className="max-w-5xl mx-auto space-y-12">
+          {hasLeadInstructorFacts && (
+            <div className="glass-panel border border-[#00D4FF]/25 rounded-3xl p-8 md:p-10 space-y-6">
+              <div className="space-y-2">
+                <p className="text-xs font-bold uppercase tracking-widest text-[#00D4FF] font-display">
+                  Instructor Credential Verification
+                </p>
+                <h2 className="text-2xl md:text-3xl font-black uppercase text-white font-display tracking-tight">
+                  Lead Dive Instructor Details
+                </h2>
+                <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                  Every beginner and non-swimmer dive at Netrani Island is led 1:1 underwater.
+                </p>
+              </div>
+              <div className="grid md:grid-cols-3 gap-6">
+                {leadInstructor?.name && (
+                  <div className="bg-white/[0.03] border border-white/10 rounded-2xl p-5 space-y-1">
+                    <p className="text-[11px] uppercase tracking-widest text-gray-400 font-bold">
+                      Lead Instructor
+                    </p>
+                    <p className="text-base font-bold text-white font-display">
+                      {leadInstructor.name}
+                    </p>
+                  </div>
+                )}
+                {leadInstructor?.certification && (
+                  <div className="bg-white/[0.03] border border-white/10 rounded-2xl p-5 space-y-1">
+                    <p className="text-[11px] uppercase tracking-widest text-gray-400 font-bold">
+                      Certification &amp; Credential
+                    </p>
+                    <p className="text-base font-bold text-white font-display">
+                      {leadInstructor.certification}
+                    </p>
+                  </div>
+                )}
+                {leadInstructor?.experienceYears && (
+                  <div className="bg-white/[0.03] border border-white/10 rounded-2xl p-5 space-y-1">
+                    <p className="text-[11px] uppercase tracking-widest text-gray-400 font-bold">
+                      Years of Experience
+                    </p>
+                    <p className="text-base font-bold text-white font-display">
+                      {leadInstructor.experienceYears}
+                    </p>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          <div className="space-y-6">
+            <h2 className="text-2xl md:text-3xl font-black uppercase text-white font-display tracking-tight text-center">
+              How Our Dive Day Team Supports You
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="glass-panel border border-white/10 rounded-2xl p-6 space-y-2">
+                <h3 className="text-lg font-bold text-[#00D4FF] font-display">
+                  Check-In &amp; Medical Screening
+                </h3>
+                <p className="text-sm text-gray-300 leading-relaxed">
+                  Our shore desk at Temple Main Road greets guests before departure, completes age verification (10 to 60 years) and medical declarations, and sizes wetsuits, masks, and fins cleanly before boarding.
+                </p>
+              </div>
+              <div className="glass-panel border border-white/10 rounded-2xl p-6 space-y-2">
+                <h3 className="text-lg font-bold text-[#00D4FF] font-display">
+                  Offshore Boat Crew
+                </h3>
+                <p className="text-sm text-gray-300 leading-relaxed">
+                  Our marine crew navigates the 19 km sea crossing from Murudeshwar beach to Netrani Island, enforces life-jacket safety across open water, and assists non-diving companions enjoying surface views.
+                </p>
+              </div>
+              <div className="glass-panel border border-white/10 rounded-2xl p-6 space-y-2">
+                <h3 className="text-lg font-bold text-[#00D4FF] font-display">
+                  1:1 Underwater Guidance
+                </h3>
+                <p className="text-sm text-gray-300 leading-relaxed">
+                  On site, your dive guide teaches regulator breathing and hand signals, checks comfort at shallow depth first, and stays with you throughout the dive up to a maximum depth of 12 metres.
+                </p>
+              </div>
+            </div>
+            <div className="text-center pt-4">
+              <Link
+                href="/contact"
+                className="inline-block bg-[#00D4FF] text-black font-bold py-3.5 px-8 rounded-full text-xs uppercase tracking-widest hover:bg-[#80e9ff] transition-all font-display"
+              >
+                Contact Our Dive Team →
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </main>

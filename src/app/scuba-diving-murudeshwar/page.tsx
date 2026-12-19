@@ -134,8 +134,8 @@ export default function ScubaDivingMurudeshwar() {
                 <span>beginner scuba slots</span>
               </div>
               <div className="netrani-trust-item">
-                <strong>PADI</strong>
-                <span>check the assigned centre listing</span>
+                <strong>1:1 Guides</strong>
+                <span>ask us for our instructor credentials</span>
               </div>
               <div className="netrani-trust-item">
                 <strong>Water check</strong>
@@ -165,8 +165,8 @@ export default function ScubaDivingMurudeshwar() {
                 <div className="netrani-banner__text">
                   <h2>Netrani scuba diving price, slots, and 1-on-1 support</h2>
                   <p>
-                    A current public operator example supports the “from ₹3,500” starting point. Before paying, confirm
-                    the assigned operator, participant eligibility, instructor supervision, equipment, briefing, exact
+                    A current public operator example supports the “from ₹3,500” starting point. Before paying, ask us to
+                    confirm your date, participant eligibility, instructor supervision, equipment, briefing, exact
                     inclusions and weather terms. A 1-on-1 instructor ratio is not universal and must appear in your
                     written confirmation if promised.
                   </p>
@@ -208,20 +208,6 @@ export default function ScubaDivingMurudeshwar() {
               <p className="section__description">
                 The right Netrani scuba booking is not only a low poster price. Before you pay, confirm the inclusions,
                 operator fit, media delivery, meeting point, and weather or reschedule rule in writing.
-              </p>
-              <p className="service-note">
-                <strong>Source check (9 August 2026):</strong> the starting point is supported by a current public
-                operator page showing ₹3,499 and ₹4,499 examples with different inclusions. PADI's official centre
-                directory currently lists Scuba Spirit in Murudeshwar, but that does not validate every seller or
-                guarantee which centre will fulfil a booking. Check the{" "}
-                <a href="https://dolphindive.net/" target="_blank" rel="noopener noreferrer">
-                  current operator example
-                </a>{" "}
-                and the{" "}
-                <a href="https://www.padi.com/dive-center/india/scuba-spirit/" target="_blank" rel="noopener noreferrer">
-                  PADI centre listing
-                </a>
-                , then verify your assigned operator in writing.
               </p>
               <div className="service-table-wrap">
                 <table className="service-table" aria-label="Netrani scuba booking proof checklist">
@@ -309,13 +295,13 @@ export default function ScubaDivingMurudeshwar() {
               <div className="netrani-split">
                 <div>
                   <span className="section__subtitle">Trusted booking help</span>
-                  <h2 className="section__title netrani-h2">Why book Netrani scuba through Book Murudeshwar?</h2>
+                  <h2 className="section__title netrani-h2">Why book Netrani scuba directly with Murudeshwar Scuba Dive?</h2>
                   <p className="section__description">
-                    We provide local booking support for travellers comparing scuba diving in Murudeshwar. Ask us to
-                    identify the proposed operator and set out the price, inclusions, reporting time and weather terms
-                    in writing. Pay only after those details and the cancellation policy are clear.
+                    We run direct Netrani Island scuba trips from Murudeshwar and provide clear booking support.
+                    Before you pay, we set out the price, inclusions, reporting time and weather terms in writing. Pay
+                    only after those details and the cancellation policy are clear.
                   </p>
-                  <div className="netrani-proof-grid" aria-label="Book Murudeshwar scuba proof">
+                  <div className="netrani-proof-grid" aria-label="Murudeshwar Scuba Dive booking support">
                     {pageData.whyBookReasoning.map((item, idx) => (
                       <div key={idx} className="netrani-proof">
                         <i className={item.icon} aria-hidden="true"></i>
@@ -357,7 +343,7 @@ export default function ScubaDivingMurudeshwar() {
               <span className="section__subtitle">Booking examples</span>
               <h2 className="section__title netrani-h2">Useful booking scenarios &amp; visual gallery</h2>
               <p className="section__description">
-                These graphics are retained as <strong>editorial examples</strong> of useful booking conversations and actual scuba explorations around Netrani. Use them to see what to ask about price, eligibility, weather and media delivery; request independently verifiable recent reviews for the assigned operator if those matter to your decision.
+                These graphics are retained as <strong>editorial examples</strong> of useful booking conversations and actual scuba explorations around Netrani. Use them to see what to ask about price, eligibility, weather and media delivery; ask us for recent verifiable reviews if those matter to your decision.
               </p>
               <div className="netrani-testimonial-grid" aria-label="Illustrative scuba booking conversation scenarios">
                 {pageData.bookingScenarios.map((scenario, idx) => (
@@ -723,15 +709,14 @@ export default function ScubaDivingMurudeshwar() {
               <h3 className="section__title netrani-h2">Step 1: Confirm availability and reporting time</h3>
               <p className="service-lede service-lede--flush">
                 Scuba at Netrani Island is not like a “walk-in ticket”. The boat has limited capacity, and the sea
-                conditions decide whether the trip runs at full strength. When you message to book, ask for your date,
-                group size, assigned operator and reporting time in writing. Anyone who does not swim confidently and
+                conditions decide whether the trip runs at full strength. When you message us to book, confirm your date,
+                group size, instructor assignment and reporting time in writing. Anyone who does not swim confidently and
                 every child should be assessed against the operator's health, water-comfort, skills and age rules—not
                 automatically placed into a “suitable” plan.
               </p>
               <h3 className="section__title netrani-h2">Step 2: Reach the meeting point and complete briefing</h3>
               <p className="service-lede service-lede--flush">
-                On the day, report to the exact point named by the assigned operator; no single universal Murudeshwar
-                meeting point was verified. The team should explain the boat procedure, equipment, required skills and
+                On the day, report to the exact Murudeshwar meeting point we confirm in writing for your trip. Our team should explain the boat procedure, equipment, required skills and
                 dive plan. Ask questions before boarding and again before entering the water.
               </p>
               <h3 className="section__title netrani-h2">Step 3: Boat ride to Netrani Island</h3>
@@ -864,8 +849,7 @@ export default function ScubaDivingMurudeshwar() {
               <p className="service-lede service-lede--flush">
                 The cost of scuba diving in Murudeshwar is not only the “dive” itself. Netrani is offshore, so you are
                 paying for a full operational setup: the boat, crew, instructors, equipment, and safety readiness. A
-                higher price does not prove good maintenance or safer practice, so verify the operator, equipment
-                checks, supervision and emergency plan separately from price.
+                higher price does not prove good maintenance or safer practice, so confirm our equipment checks, supervision and emergency plan separately from price.
               </p>
               <h3 className="section__title netrani-h2">What your payment typically covers</h3>
               <ul className="service-ol font-semibold text-gray-400 space-y-2 mt-2">
@@ -961,8 +945,8 @@ export default function ScubaDivingMurudeshwar() {
             <span className="section__subtitle">Package</span>
             <h2 className="section__title">Discover Scuba Diving (DSD)</h2>
             <p className="section__description">
-              A first-experience option for eligible beginners. Allow much of the day and use the assigned operator's
-              written reporting and return schedule.
+              A first-experience option for eligible beginners. Allow much of the day and follow our written reporting
+              and return schedule.
             </p>
           </header>
           <div className="service-card">
@@ -1241,9 +1225,8 @@ export default function ScubaDivingMurudeshwar() {
                 ))}
               </ul>
               <p className="service-lede service-lede--spaced">
-                Use these basics to question any operator proposed for your group. We can help compare options, but you
-                should ask for the assigned centre name, instructor credentials, emergency readiness and written terms
-                rather than relying on a general “verified partner” statement.
+                Use these basics before you reserve any dive. We share our instructor credentials, emergency readiness
+                and written terms directly with you before booking rather than relying on vague assurances.
               </p>
             </div>
           </div>
@@ -1332,9 +1315,8 @@ export default function ScubaDivingMurudeshwar() {
             <span className="section__subtitle">Location</span>
             <h2 className="section__title">Meeting point in Murudeshwar</h2>
             <p className="section__description">
-              The meeting point depends on the assigned operator and departure arrangement. Get the exact map pin,
-              landmark, contact person and reporting time in the same written confirmation; do not travel only to a
-              generic “harbour” pin.
+              We confirm the exact Murudeshwar meeting-point map pin, landmark, contact person and reporting time in
+              the same written confirmation; do not travel only to a generic “harbour” pin.
             </p>
           </header>
           <div className="service-card">

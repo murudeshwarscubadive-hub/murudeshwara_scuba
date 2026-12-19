@@ -213,7 +213,7 @@ Please let me know if slots are available for our group!`;
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
           </span>
           <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">
-            Booking Desk Online
+            Direct Dive Team Online
           </span>
         </div>
         <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-full text-[10px] font-semibold text-gray-300">

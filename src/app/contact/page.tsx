@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { businessFacts } from "@/data/business-facts";
 
 export const metadata: Metadata = {
-  title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & Booking Desk",
+  title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & WhatsApp",
   description:
     "Get the direct Murudeshwar scuba diving contact number, WhatsApp desk, map directions, and reporting location details for Netrani Island bookings.",
   keywords: [
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "https://www.murudeshwarscubadive.in/contact",
   },
   openGraph: {
-    title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & Booking Desk",
+    title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & WhatsApp",
     description:
       "Get the direct Murudeshwar scuba diving contact number, WhatsApp desk, map directions, and reporting location details for Netrani Island bookings.",
     url: "https://www.murudeshwarscubadive.in/contact",
@@ -264,12 +265,22 @@ export default function Contact() {
             <h2 className="text-2xl font-black text-white uppercase tracking-tight font-display">Business Hours</h2>
           </div>
           <div className="grid grid-cols-2 gap-y-8 gap-x-6 text-center">
-            <div>
-              <p className="text-gray-500 text-[10px] uppercase tracking-widest font-semibold mb-1">
-                Office Hours
-              </p>
-              <p className="text-white font-bold font-display text-lg">7:00 AM - 8:00 PM</p>
-            </div>
+            {businessFacts.officeHours && (
+              <div>
+                <p className="text-gray-500 text-[10px] uppercase tracking-widest font-semibold mb-1">
+                  Office &amp; Desk Hours
+                </p>
+                <p className="text-white font-bold font-display text-lg">{businessFacts.officeHours}</p>
+              </div>
+            )}
+            {businessFacts.reportingTime && (
+              <div>
+                <p className="text-gray-500 text-[10px] uppercase tracking-widest font-semibold mb-1">
+                  Morning Reporting Time
+                </p>
+                <p className="text-white font-bold font-display text-lg">{businessFacts.reportingTime}</p>
+              </div>
+            )}
             <div>
               <p className="text-gray-500 text-[10px] uppercase tracking-widest font-semibold mb-1">
                 Dive Times
@@ -288,8 +299,22 @@ export default function Contact() {
               </p>
               <p className="text-white font-bold font-display text-lg">October - May</p>
             </div>
+            <div>
+              <p className="text-gray-500 text-[10px] uppercase tracking-widest font-semibold mb-1">
+                Offshore Crossing
+              </p>
+              <p className="text-white font-bold font-display text-lg">19 km to Netrani</p>
+            </div>
           </div>
-          <p className="text-center text-gray-500 text-xs font-semibold uppercase tracking-wider mt-10">
+          <div className="mt-8 pt-6 border-t border-white/10 text-left space-y-2 text-xs text-gray-300 leading-relaxed">
+            <p className="font-bold text-[#00D4FF] uppercase tracking-wider">
+              What to share when you message or call us
+            </p>
+            <p>
+              Let us know your preferred dive date, total number of divers (ages 10 to 60) and non-diving companions, whether anyone is a non-swimmer, and any medical questions in advance. We confirm morning reporting on Temple Main Road and weather conditions directly before your trip.
+            </p>
+          </div>
+          <p className="text-center text-gray-500 text-xs font-semibold uppercase tracking-wider mt-6">
             Diving operations pause during monsoon season (June through September) per maritime authority guidelines
           </p>
         </div>

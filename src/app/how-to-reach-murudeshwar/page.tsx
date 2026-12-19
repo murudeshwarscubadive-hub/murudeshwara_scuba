@@ -203,7 +203,7 @@ export default function HowToReach() {
             <div className="bg-black/30 border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row justify-between items-center gap-6">
               <div>
                 <h4 className="text-lg font-bold text-white mb-1 font-display">
-                  Dive Booking Desk
+                  Murudeshwar Scuba Dive
                 </h4>
                 <p className="text-xs text-gray-400 font-medium">
                   Temple Main Road, Murudeshwar, Karnataka 581350

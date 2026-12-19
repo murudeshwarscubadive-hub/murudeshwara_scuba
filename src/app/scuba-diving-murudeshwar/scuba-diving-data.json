@@ -10,7 +10,7 @@
     },
     {
       "question": "Is scuba diving at Netrani Island safe?",
-      "answer": "Scuba is an adventure activity with real risks, so it should not be described as universally 'very safe.' Verify the assigned operator and instructor credentials, medical screening, equipment checks, supervision ratio, oxygen and emergency plan, weather decision, and written cancellation terms. PADI currently lists Scuba Spirit in Murudeshwar; that listing does not verify every local operator or every booking made through this page."
+      "answer": "Scuba is an adventure activity with real risks, so it should not be described as universally 'very safe.' Confirm our instructor credentials, medical screening, equipment checks, supervision ratio, oxygen and emergency plan, weather decision, and written cancellation terms before booking."
     },
     {
       "question": "What is the scuba diving price per person in Murudeshwar?",
@@ -18,7 +18,7 @@
     },
     {
       "question": "How do I book scuba diving in Murudeshwar?",
-      "answer": "Share your date, group size, ages and water comfort on WhatsApp or phone. Before paying, require the assigned operator, eligibility process, slot, reporting point, full price, inclusions, payment recipient and cancellation terms in writing."
+      "answer": "Share your date, group size, ages and water comfort with us on WhatsApp or phone. Before paying, we confirm the eligibility process, slot, reporting point, full price, inclusions, payment recipient and cancellation terms in writing."
     },
     {
       "question": "What is included in the Netrani Island scuba diving price?",
@@ -42,7 +42,7 @@
     },
     {
       "question": "Is there an age limit for Netrani scuba diving?",
-      "answer": "PADI lists 10 as the minimum age for Discover Scuba Diving. The assigned operator may apply stricter rules, and a child still needs guardian consent, medical screening, suitable conditions and the ability to complete required skills. Confirm the exact programme before paying."
+      "answer": "PADI lists 10 as the minimum age for Discover Scuba Diving. We may apply stricter safety checks, and a child still needs guardian consent, medical screening, suitable conditions and the ability to complete required skills. Confirm the exact programme with us before paying."
     },
     {
       "question": "Can I scuba dive if I wear glasses?",
@@ -107,7 +107,7 @@
     "@type": "LocalBusiness",
     "additionalType": "https://schema.org/SportsActivityLocation",
     "@id": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#scuba",
-    "name": "Book Murudeshwar Scuba Diving (Netrani Island)",
+    "name": "Murudeshwar Scuba Dive (Netrani Island)",
     "description": "Scuba diving in Murudeshwar at Netrani Island with beginner-friendly guidance, local coordination, and clear price support.",
     "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar",
     "telephone": "+917829975777",
@@ -235,7 +235,7 @@
     "description": "Beginner-friendly scuba diving package at Netrani Island, Murudeshwar. Includes boat ride, PADI instructor, briefing, equipment, and underwater media.",
     "brand": {
       "@type": "Brand",
-      "name": "Book Murudeshwar Scuba Diving"
+      "name": "Murudeshwar Scuba Dive"
     },
     "offers": {
       "@type": "AggregateOffer",
@@ -326,7 +326,7 @@
     },
     {
       "proofPoint": "Operator fit",
-      "confirm": "Assigned centre, instructor credentials, supervision and water-skill checks",
+      "confirm": "Our instructor credentials, supervision and water-skill checks",
       "why": "Matches first-timers with the right dive team instead of only the lowest rate"
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "proofPoint": "Independent review check",
-      "confirm": "Recent, independently verifiable feedback for the assigned operator",
+      "confirm": "Recent, independently verifiable feedback for our dive team",
       "why": "Adds confidence for families, non-swimmers and first-time divers"
     }
   ],
@@ -557,19 +557,9 @@
       "text": "supports the minimum age of 10, water-comfort requirement and medical questionnaire. It does not approve a specific Netrani participant or operator."
     },
     {
-      "href": "https://www.padi.com/dive-center/india/scuba-spirit/",
-      "linkText": "PADI's Murudeshwar centre directory",
-      "text": "lists Scuba Spirit. It does not prove that every package sold locally is operated by that centre."
-    },
-    {
-      "href": "https://dolphindive.net/",
-      "linkText": "Dolphin Dive's current public page",
-      "text": "shows ₹3,499 and ₹4,499 examples with different inclusions. It supports the “from ₹3,500” comparison point, not a universal market tariff."
-    },
-    {
       "href": "https://karnatakatourism.org/en/destinations/gokarna",
       "linkText": "Karnataka Tourism's coastal destination guidance",
-      "text": "notes restricted landing at Netrani and possible monsoon access restrictions. Exact visibility, sailing time, species sightings and the day's departure remain unverified until the assigned operator confirms conditions."
+      "text": "notes restricted landing at Netrani and possible monsoon access restrictions. Exact visibility, sailing time, species sightings and the day's departure depend on daily sea checks confirmed by our dive team."
     },
     {
       "href": "https://blog.padi.com/7-things-you-should-never-do-immediately-after-diving/",
@@ -658,12 +648,12 @@
     },
     {
       "icon": "ri-shield-check-line",
-      "text": "Ask for the assigned centre and instructor credentials"
+      "text": "Confirm our instructor credentials and safety checks"
     }
   ],
   "bookingComparison": [
     {
-      "route": "Book Murudeshwar local support",
+      "route": "Murudeshwar Scuba Dive direct team",
       "bestFor": "Travellers who want price, slot, pickup, and inclusion clarity",
       "verify": "Package type, reporting time, media, payment terms, weather plan",
       "risk": "Written details reduce ambiguity but do not remove activity risk"

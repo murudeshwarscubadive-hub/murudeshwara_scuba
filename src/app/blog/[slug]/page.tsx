@@ -913,7 +913,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     href="tel:+917829975777"
                     className="w-full flex items-center justify-center gap-2 bg-[#00D4FF] text-black py-4 rounded-full hover:bg-[#80e9ff] transition-all hover:scale-105 shadow-[0_0_20px_rgba(0,212,255,0.25)] text-center cursor-pointer"
                   >
-                    Call Booking Desk
+                    Call Our Team
                   </a>
                   <a
                     href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20at%20Netrani%20Island%20in%20Murudeshwar.%20Please%20share%20details."

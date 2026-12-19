@@ -236,10 +236,6 @@ export default function NetraniScubaDiving() {
 
   const faqs = [
     {
-      q: "Is this the official Netrani scuba diving package in Murudeshwar?",
-      a: "Yes. This is our comprehensive Netrani Island diving expedition departing directly from Murudeshwar beach. It features dedicated 1:1 certified instructor guidance, full boat transit, premium equipment, extended bottom time, and free HD media.",
-    },
-    {
       q: "Is it safe for beginners and first-timers?",
       a: "Yes. Every beginner diver is paired individually with a certified dive instructor throughout the entire dive. You receive a thorough theory and shallow-water briefing before entering the water, and your instructor maintains physical contact to regulate buoyancy and depth.",
     },
