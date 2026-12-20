@@ -93,81 +93,17 @@
       "@id": "https://www.murudeshwarscubadive.in/#website"
     },
     "publisher": {
-      "@id": "https://www.murudeshwarscubadive.in/#organization"
+      "@id": "https://www.murudeshwarscubadive.in/#business"
+    },
+    "about": {
+      "@id": "https://www.murudeshwarscubadive.in/#business"
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://www.murudeshwarscubadive.in/images/netrani-diver.png"
+      "url": "https://www.murudeshwarscubadive.in/images/netrani-diver.webp"
     },
     "datePublished": "2024-01-01",
     "dateModified": "2026-08-09"
-  },
-  "localBusiness": {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "additionalType": "https://schema.org/SportsActivityLocation",
-    "@id": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#scuba",
-    "name": "Murudeshwar Scuba Dive (Netrani Island)",
-    "description": "Scuba diving in Murudeshwar at Netrani Island with beginner-friendly guidance, local coordination, and clear price support.",
-    "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar",
-    "telephone": "+917829975777",
-    "image": "https://www.murudeshwarscubadive.in/images/netrani-diver.png",
-    "logo": "https://www.murudeshwarscubadive.in/favicon-32x32.png",
-    "email": "murudeshwar.scuba.dive@gmail.com",
-    "priceRange": "₹3,500 - ₹4,500",
-    "currenciesAccepted": "INR",
-    "paymentAccepted": "Cash, UPI",
-    "slogan": "Trusted local booking support for Netrani Island scuba slots",
-    "parentOrganization": {
-      "@id": "https://www.murudeshwarscubadive.in/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Sea View Road, Near Temple",
-      "addressLocality": "Murudeshwar",
-      "addressRegion": "Karnataka",
-      "postalCode": "581350",
-      "addressCountry": "IN"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 14.0942,
-      "longitude": 74.484
-    },
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Murudeshwar"
-      },
-      {
-        "@type": "City",
-        "name": "Bhatkal"
-      },
-      {
-        "@type": "City",
-        "name": "Gokarna"
-      },
-      {
-        "@type": "City",
-        "name": "Honnavar"
-      }
-    ],
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "07:00",
-        "closes": "17:00"
-      }
-    ],
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "telephone": "+917829975777",
-        "contactType": "booking",
-        "availableLanguage": ["en", "hi", "kn"]
-      }
-    ]
   },
   "service": {
     "@context": "https://schema.org",
@@ -176,8 +112,7 @@
     "name": "Netrani Island Scuba Diving (Discover Scuba Diving - DSD)",
     "description": "Local booking and coordination support for beginner-friendly scuba diving in Murudeshwar at Netrani Island with equipment, briefing, instructor support, and underwater photos/videos.",
     "provider": {
-      "@type": "LocalBusiness",
-      "@id": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#scuba"
+      "@id": "https://www.murudeshwarscubadive.in/#business"
     },
     "areaServed": {
       "@type": "City",
@@ -231,7 +166,7 @@
     "@type": "Product",
     "@id": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#product",
     "name": "Netrani Island Scuba Diving Package",
-    "image": "https://www.murudeshwarscubadive.in/images/netrani-diver.png",
+    "image": "https://www.murudeshwarscubadive.in/images/netrani-diver.webp",
     "description": "Beginner-friendly scuba diving package at Netrani Island, Murudeshwar. Includes boat ride, PADI instructor, briefing, equipment, and underwater media.",
     "brand": {
       "@type": "Brand",
@@ -244,8 +179,7 @@
       "highPrice": "4500",
       "offerCount": "4",
       "seller": {
-        "@type": "LocalBusiness",
-        "@id": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#scuba"
+        "@id": "https://www.murudeshwarscubadive.in/#business"
       },
       "offers": [
         {
@@ -268,55 +202,6 @@
         }
       ]
     }
-  },
-  "howTo": {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "How to book scuba diving in Murudeshwar at Netrani Island",
-    "description": "Simple booking steps for beginners: confirm price, slots, meeting point, and day plan.",
-    "totalTime": "PT9H",
-    "supply": [
-      {
-        "@type": "HowToSupply",
-        "name": "Valid ID proof"
-      }
-    ],
-    "tool": [
-      {
-        "@type": "HowToTool",
-        "name": "Swimwear / quick-dry clothes"
-      },
-      {
-        "@type": "HowToTool",
-        "name": "Towel"
-      }
-    ],
-    "step": [
-      {
-        "@type": "HowToStep",
-        "name": "Message to confirm slots",
-        "text": "Send a WhatsApp message with your date, number of people, and whether anyone is a non-swimmer. We will confirm availability and inclusions.",
-        "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#book"
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Arrive at the meeting point",
-        "text": "Reach the assigned Murudeshwar meeting point at the reporting time stated in your written confirmation.",
-        "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#meeting-point"
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Briefing and training",
-        "text": "Complete safety briefing, equipment check, and shallow-water practice with the instructor.",
-        "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#safety"
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Boat ride and guided dive",
-        "text": "Take the boat to Netrani Island and do the guided dive with instructor support.",
-        "url": "https://www.murudeshwarscubadive.in/scuba-diving-murudeshwar#schedule"
-      }
-    ]
   },
   "bookingProofChecklist": [
     {
@@ -371,13 +256,13 @@
       "desc": "Boat-side briefing, hand signals, and gear checks before the dive."
     },
     {
-      "img": "/images/blog/snorkelling-fish-netrani.jpg",
+      "img": "/images/blog/snorkelling-fish-netrani.webp",
       "alt": "Beginner-friendly scuba support for a non-swimmer at Netrani Island",
       "title": "Beginner support",
       "desc": "Close instructor support after participant eligibility and skills checks."
     },
     {
-      "img": "/images/netrani-scuba-cover.png",
+      "img": "/images/netrani-scuba-cover.webp",
       "alt": "Scuba gear and package planning on a Murudeshwar dive boat",
       "title": "Gear clarity",
       "desc": "Clean equipment layout and a simple checklist for the dive day."
@@ -570,7 +455,7 @@
   "guides": [
     {
       "href": "/blog/best-scuba-diving-netrani-island",
-      "img": "/images/blog/hero-scuba-diver-netrani-reef.jpg",
+      "img": "/images/blog/hero-scuba-diver-netrani-reef.webp",
       "alt": "Scuba diving in Murudeshwar guide",
       "icon": "ri-compass-3-line",
       "title": "Netrani Dive Site Guide",
@@ -586,7 +471,7 @@
     },
     {
       "href": "/blog/murudeshwar-scuba-diving-price-cost",
-      "img": "/images/netrani-scuba-cover.png",
+      "img": "/images/netrani-scuba-cover.webp",
       "alt": "Murudeshwar scuba diving packages",
       "icon": "ri-price-tag-3-line",
       "title": "Netrani Scuba Package Comparison",
@@ -594,7 +479,7 @@
     },
     {
       "href": "/blog/netrani-island-guide",
-      "img": "/images/blog/snorkelling-fish-netrani.jpg",
+      "img": "/images/blog/snorkelling-fish-netrani.webp",
       "alt": "Netrani Island complete guide",
       "icon": "ri-map-2-line",
       "title": "Netrani Island Complete Guide",
@@ -618,7 +503,7 @@
     },
     {
       "href": "/blog/water-sports-murudeshwar-beach-activities",
-      "img": "/images/blog/snorkelling-fish-netrani.jpg",
+      "img": "/images/blog/snorkelling-fish-netrani.webp",
       "alt": "Murudeshwar water sports and activities",
       "icon": "ri-sailboat-line",
       "title": "Murudeshwar Water Sports & Activities",
@@ -626,7 +511,7 @@
     },
     {
       "href": "/blog/netrani-island-scuba-diving-booking-how-to-book",
-      "img": "/images/group-divers.png",
+      "img": "/images/group-divers.webp",
       "alt": "Murudeshwar scuba diving booking guide",
       "icon": "ri-bookmark-3-line",
       "title": "Scuba Diving Booking Guide",

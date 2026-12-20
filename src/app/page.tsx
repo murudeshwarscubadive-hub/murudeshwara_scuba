@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import BookingTicketCard from "@/components/BookingTicketCard";
+import { BUSINESS_REF, getBusinessSchema } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Scuba Diving in Murudeshwar, Netrani Island | ₹3,500",
@@ -184,42 +185,7 @@ export default function Home() {
 
   const jsonLd = [
     {
-      "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "SportsActivityLocation"],
-      "@id": "https://www.murudeshwarscubadive.in/#location",
-      "name": "Murudeshwar Scuba Dive",
-      "image": "https://www.murudeshwarscubadive.in/hero.webp",
-      "telephone": "+917829975777",
-      "email": "murudeshwar.scuba.dive@gmail.com",
-      "url": "https://www.murudeshwarscubadive.in",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Temple Main Road, Murudeshwar Beach",
-        "addressLocality": "Murudeshwar",
-        "addressRegion": "Karnataka",
-        "postalCode": "581350",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 14.0945,
-        "longitude": 74.4844
-      },
-      "priceRange": "₹3500 - ₹4500",
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "08:00",
-        "closes": "15:00"
-      },
+      ...getBusinessSchema(),
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Murudeshwar Scuba Diving Packages",
@@ -231,10 +197,7 @@ export default function Home() {
               "name": "Netrani Island Deep Reef Dive Package",
               "description": "Full 30-40 minute scuba diving package at Netrani Island with boat transfer, 1:1 instructor, gear, and free HD media.",
               "url": "https://www.murudeshwarscubadive.in/netrani-scuba-diving",
-              "provider": {
-                "@type": "SportsActivityLocation",
-                "name": "Murudeshwar Scuba Dive"
-              }
+              "provider": BUSINESS_REF
             },
             "price": "3500",
             "priceCurrency": "INR",
@@ -247,10 +210,7 @@ export default function Home() {
               "name": "Netrani Island Extended Deep Dive Package",
               "description": "Extended 45-55 minute scuba diving package at Netrani Island with boat transfer, 1:1 instructor, gear, and free HD media.",
               "url": "https://www.murudeshwarscubadive.in/netrani-scuba-diving",
-              "provider": {
-                "@type": "SportsActivityLocation",
-                "name": "Murudeshwar Scuba Dive"
-              }
+              "provider": BUSINESS_REF
             },
             "price": "4500",
             "priceCurrency": "INR",
@@ -261,32 +221,12 @@ export default function Home() {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": "https://www.murudeshwarscubadive.in/#organization",
-      "name": "Murudeshwar Scuba Dive",
-      "url": "https://www.murudeshwarscubadive.in",
-      "logo": "https://www.murudeshwarscubadive.in/favicon-32x32.png",
-      "sameAs": [
-        "https://www.instagram.com/murudeshwar_scuba_dive/"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-78299-75777",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Kannada", "Hindi"]
-      }
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "WebSite",
       "@id": "https://www.murudeshwarscubadive.in/#website",
       "url": "https://www.murudeshwarscubadive.in",
       "name": "Murudeshwar Scuba Dive",
       "description": "Book Murudeshwar scuba diving with Netrani Island packages.",
-      "publisher": {
-        "@id": "https://www.murudeshwarscubadive.in/#organization"
-      },
+      "publisher": BUSINESS_REF,
       "inLanguage": ["en-IN", "en"]
     },
     {
@@ -330,9 +270,11 @@ export default function Home() {
           <div className="hidden md:block absolute inset-0">
             <Image
               alt="Best scuba diving in Murudeshwar at Netrani Island - underwater adventure with coral reefs"
-              src="/hero.webp"
+              src="/images/optimized/hero.webp"
               fill
               priority
+              fetchPriority="high"
+              sizes="100vw"
               className="object-cover object-center scale-105 hover:scale-100 transition-transform duration-[10000ms] ease-out"
               quality={85}
             />
@@ -340,9 +282,11 @@ export default function Home() {
           <div className="md:hidden absolute inset-0">
             <Image
               alt="Beginner scuba diving session at Netrani Island reef in Murudeshwar, Karnataka"
-              src="/heromobile.webp"
+              src="/images/optimized/heromobile.webp"
               fill
               priority
+              fetchPriority="high"
+              sizes="100vw"
               className="object-cover object-center"
               quality={85}
             />
@@ -362,6 +306,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/fishing.png"
             fill
+            sizes="112px"
             className="object-contain"
           />
         </div>
@@ -573,8 +518,9 @@ export default function Home() {
           <Image
             alt=""
             aria-hidden="true"
-            src="/images/sideimg.png"
+            src="/images/sideimg.webp"
             fill
+            sizes="200px"
             className="object-contain object-left-top"
           />
         </div>
@@ -584,6 +530,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/packages-star.png"
             fill
+            sizes="128px"
             className="object-contain"
           />
         </div>
@@ -593,6 +540,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/packages-oxygen.png"
             fill
+            sizes="112px"
             className="object-contain"
           />
         </div>
@@ -602,6 +550,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/packages-fish.png"
             fill
+            sizes="144px"
             className="object-contain"
           />
         </div>
@@ -611,6 +560,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/fishing.png"
             fill
+            sizes="160px"
             className="object-contain"
           />
         </div>
@@ -631,8 +581,9 @@ export default function Home() {
               <div className="h-72 overflow-hidden relative flex-shrink-0">
                 <Image
                   alt="Certified scuba diver swimming near the coral reef of Netrani Island, Murudeshwar"
-                  src="/images/netrani-diver.png"
+                  src="/images/netrani-diver.webp"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 512px"
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#001c33] via-transparent to-transparent opacity-90"></div>
@@ -644,7 +595,7 @@ export default function Home() {
                   </span>
                 </div>
                 <h3 className="text-2xl md:text-3xl font-black text-white uppercase mb-5 leading-tight font-display">
-                  Netrani Island <br /> Deep Reef Dive
+                  Netrani Island <br />Deep Reef Dive
                 </h3>
                 <ul className="space-y-4 mb-8 text-gray-300 text-sm font-medium flex-grow">
                   <li className="flex items-start gap-3">
@@ -713,8 +664,9 @@ export default function Home() {
               <div className="h-72 overflow-hidden relative flex-shrink-0">
                 <Image
                   alt="Scuba diver exploring coral reef at Netrani Island during extended deep dive"
-                  src="/images/deep-dive.png"
+                  src="/images/deep-dive.webp"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 512px"
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#001c33] via-transparent to-transparent opacity-90"></div>
@@ -731,7 +683,7 @@ export default function Home() {
                   </span>
                 </div>
                 <h3 className="text-2xl md:text-3xl font-black text-white uppercase mb-5 leading-tight font-display">
-                  Netrani Island <br /> Extended Deep Dive
+                  Netrani Island <br />Extended Deep Dive
                 </h3>
                 <ul className="space-y-4 mb-8 text-gray-300 text-sm font-medium flex-grow">
                   <li className="flex items-start gap-3">
@@ -1514,8 +1466,9 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10 md:col-span-2 md:row-span-2">
               <Image
                 alt="First-time scuba diver experiencing Netrani Island coral reef with certified dive guide"
-                src="/images/murudeshwara/netrani_island_scuba_diving.webp"
+                src="/images/optimized/murudeshwara/netrani_island_scuba_diving.webp"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 100vw, 66vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#00111F]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8">
@@ -1532,8 +1485,9 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Scuba diver recording underwater memories during a guided Netrani Island dive"
-                src="/images/murudeshwara/murudeshwar_scuba_diving.webp"
+                src="/images/optimized/murudeshwara/murudeshwar_scuba_diving.webp"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#00111F]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6">
@@ -1550,8 +1504,9 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Diver practicing calm buoyancy and breathing among Netrani reef fish"
-                src="/images/murudeshwara/netrani_island_coral_reef.webp"
+                src="/images/optimized/murudeshwara/netrani_island_coral_reef.webp"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#00111F]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6">
@@ -1568,8 +1523,9 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Pufferfish swimming near rocky coral formations at Netrani Island, Murudeshwar"
-                src="/images/murudeshwara/netrani_island_marine_life.webp"
+                src="/images/optimized/murudeshwara/netrani_island_marine_life.webp"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#00111F]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6">
@@ -1586,8 +1542,9 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Dive buddies sharing underwater hand signals during a guided dive session"
-                src="/images/murudeshwara/murudeshwar_diving_experience.webp"
+                src="/images/optimized/murudeshwara/murudeshwar_diving_experience.webp"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#00111F]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6">
@@ -1669,6 +1626,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/packages-star.png"
             fill
+            sizes="128px"
             className="object-contain"
           />
         </div>
@@ -1678,6 +1636,7 @@ export default function Home() {
             aria-hidden="true"
             src="/images/packages-oxygen.png"
             fill
+            sizes="96px"
             className="object-contain"
           />
         </div>
@@ -1710,8 +1669,9 @@ export default function Home() {
             <div className="relative w-64 md:w-[380px] h-64 md:h-[380px]">
               <Image
                 alt="Vibrant tropical marine fish species living in the coral reefs of Netrani Island, Murudeshwar"
-                src="/images/tropical-fish1.png"
+                src="/images/tropical-fish1.webp"
                 fill
+                sizes="(max-width: 768px) 256px, 380px"
                 className="object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] rotate-[-10deg] hover:rotate-0 transition-transform duration-[1500ms]"
               />
             </div>
@@ -1721,6 +1681,7 @@ export default function Home() {
                 aria-hidden="true"
                 src="/images/fishing.png"
                 fill
+                sizes="96px"
                 className="object-contain"
               />
             </div>
@@ -1730,6 +1691,7 @@ export default function Home() {
                 aria-hidden="true"
                 src="/images/packages-fish.png"
                 fill
+                sizes="80px"
                 className="object-contain"
               />
             </div>

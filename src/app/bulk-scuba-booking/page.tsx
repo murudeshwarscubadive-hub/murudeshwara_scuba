@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { businessFacts } from "@/data/business-facts";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Group & Bulk Scuba Diving in Murudeshwar: College & Corporate Packages",
@@ -155,6 +156,7 @@ export default function BulkBooking() {
       "url": "https://www.murudeshwarscubadive.in/bulk-scuba-booking",
       "name": "Group & Bulk Scuba Diving in Murudeshwar: College & Corporate Packages",
       "description": "Organizing a group dive trip to Netrani Island? Dedicated boat charters and coordinated dive logistics for families, colleges, offices, and friend groups.",
+      "about": BUSINESS_REF,
     },
     {
       "@context": "https://schema.org",

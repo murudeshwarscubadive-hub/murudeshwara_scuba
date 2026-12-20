@@ -77,10 +77,8 @@ export default function ScubaDivingMurudeshwar() {
       })),
     },
     pageData.webPage,
-    pageData.localBusiness,
     pageData.service,
     pageData.product,
-    pageData.howTo,
   ];
 
   return (
@@ -324,7 +322,7 @@ export default function ScubaDivingMurudeshwar() {
                     height={675}
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
-                    src="/images/deep-dive.png"
+                    src="/images/deep-dive.webp"
                   />
                   <figcaption className="netrani-split__caption">
                     Clear equipment and package expectations make booking easier for first-time divers.
@@ -444,9 +442,10 @@ export default function ScubaDivingMurudeshwar() {
                     alt="Netrani Island scuba diving from Murudeshwar (beginner-friendly guided dive)"
                     width={1200}
                     height={675}
+                    fetchPriority="high"
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
-                    src="/images/netrani-diver.png"
+                    src="/images/netrani-diver.webp"
                   />
                 </div>
               </div>
@@ -1157,7 +1156,7 @@ export default function ScubaDivingMurudeshwar() {
                     height={675}
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
-                    src="/images/blog/snorkelling-fish-netrani.jpg"
+                    src="/images/blog/snorkelling-fish-netrani.webp"
                   />
                   <figcaption className="netrani-split__caption">
                     Instructor support follows—not replaces—health, water-comfort and skills checks.

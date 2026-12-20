@@ -63,6 +63,12 @@ body {
   color: var(--foreground);
 }
 
+@media (max-width: 639px) {
+  main {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+}
+
 /* Glassmorphism custom classes */
 .glass-panel {
   background: rgba(255, 255, 255, 0.03);

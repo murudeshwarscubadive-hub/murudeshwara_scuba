@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { getAllPosts } from "@/data/posts";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Murudeshwar Scuba Guides (2026): Price, Timings, Age Limit & Booking",
@@ -76,6 +77,7 @@ export default function BlogListing() {
       "url": "https://www.murudeshwarscubadive.in/blog",
       "name": "Murudeshwar Scuba Guides & Journal",
       "description": "Your ultimate guide to diving in Murudeshwar. Discover Netrani Island, plan your travel, and see safety guidelines.",
+      "publisher": BUSINESS_REF,
       "blogPost": posts.map((post) => ({
         "@type": "BlogPosting",
         "headline": post.title,
@@ -206,16 +208,19 @@ export default function BlogListing() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {generalPosts.map((post) => (
+            {generalPosts.map((post, idx) => (
               <article
                 key={post.slug}
                 className="group relative flex flex-col h-full bg-[#00111F] rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(0,212,255,0.08)] hover:border-[#00D4FF]/25 shadow-2xl"
               >
                 <div className="relative h-52 overflow-hidden">
                   <Image
-                    src={post.coverImage || "/images/netrani-diver.png"}
+                    src={post.coverImage || "/images/netrani-diver.webp"}
                     alt={post.title}
                     fill
+                    priority={idx === 0}
+                    fetchPriority={idx === 0 ? "high" : undefined}
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-[#00111F]/20 to-transparent"></div>

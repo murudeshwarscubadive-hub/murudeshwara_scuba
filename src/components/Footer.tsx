@@ -4,7 +4,7 @@ import WeatherStats from "./WeatherStats";
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-b from-[#00111F] to-[#002B5B] text-white pt-24 pb-12 border-t border-white/10 relative overflow-hidden font-sans">
+    <footer className="bg-gradient-to-b from-[#00111F] to-[#002B5B] text-white pt-24 pb-28 sm:pb-12 border-t border-white/10 relative overflow-hidden font-sans">
       {/* Decorative background images */}
       <div className="absolute top-20 left-10 w-48 h-48 opacity-10 animate-float pointer-events-none">
         <Image
@@ -12,6 +12,7 @@ export default function Footer() {
           alt=""
           aria-hidden="true"
           fill
+          sizes="192px"
           className="object-contain"
         />
       </div>
@@ -21,6 +22,7 @@ export default function Footer() {
           alt=""
           aria-hidden="true"
           fill
+          sizes="128px"
           className="object-contain"
         />
       </div>

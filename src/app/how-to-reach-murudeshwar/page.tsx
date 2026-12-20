@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "How to Reach Murudeshwar: Directions, Map & Travel Info",
@@ -123,7 +124,8 @@ export default function HowToReach() {
       "@id": "https://www.murudeshwarscubadive.in/how-to-reach-murudeshwar/#webpage",
       "url": "https://www.murudeshwarscubadive.in/how-to-reach-murudeshwar",
       "name": "How to Reach Murudeshwar: Directions, Map & Travel Info",
-      "description": "Easiest ways to reach Murudeshwar for scuba diving. Travel guidelines from Bangalore, Mangalore, Gokarna, and Udupi by bus, train, or road."
+      "description": "Easiest ways to reach Murudeshwar for scuba diving. Travel guidelines from Bangalore, Mangalore, Gokarna, and Udupi by bus, train, or road.",
+      "about": BUSINESS_REF
     },
     {
       "@context": "https://schema.org",

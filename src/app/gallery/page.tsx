@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Netrani Underwater Gallery: Scuba Diving Photos & Videos",
@@ -126,6 +127,7 @@ export default function Gallery() {
       "url": "https://www.murudeshwarscubadive.in/gallery",
       "name": "Netrani Island Scuba Diving Underwater Gallery",
       "description": "Real underwater photos and videos from our daily scuba diving trips at Netrani Island, Murudeshwar.",
+      "publisher": BUSINESS_REF,
       "image": images.map((img) => ({
         "@type": "ImageObject",
         "url": `https://www.murudeshwarscubadive.in${img.src}`,

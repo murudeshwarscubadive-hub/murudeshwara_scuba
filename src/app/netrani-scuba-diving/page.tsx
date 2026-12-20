@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Netrani Island Scuba Diving Guide: Season, Depth, Marine Life",
@@ -329,20 +330,7 @@ export default function NetraniScubaDiving() {
       "serviceType": "Scuba Diving Excursion",
       "image": "https://www.murudeshwarscubadive.in/images/netrani-diver.png",
       "description": "Full Netrani Island scuba diving experience from Murudeshwar. Includes scenic boat crossing, 30-40 mins dive time, gear rental, PADI instructor guidance, and free HD photos & videos.",
-      "provider": {
-        "@type": "SportsActivityLocation",
-        "name": "Murudeshwar Scuba Dive",
-        "url": "https://www.murudeshwarscubadive.in",
-        "telephone": "+917829975777",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Temple Main Road, Murudeshwar Beach",
-          "addressLocality": "Murudeshwar",
-          "addressRegion": "Karnataka",
-          "postalCode": "581350",
-          "addressCountry": "IN"
-        }
-      },
+      "provider": BUSINESS_REF,
       "areaServed": {
         "@type": "AdministrativeArea",
         "name": "Murudeshwar, Karnataka, India"
@@ -417,10 +405,12 @@ export default function NetraniScubaDiving() {
       <section className="relative h-[70vh] w-full bg-[#00111F] pt-24">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/netrani-diver.png"
+            src="/images/netrani-diver.webp"
             alt="Scuba diver exploring vibrant coral reef ecosystem at Netrani Island off Murudeshwar coast"
             fill
             priority
+            fetchPriority="high"
+            sizes="100vw"
             className="object-cover opacity-35"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-[#00111F]/30 to-transparent"></div>

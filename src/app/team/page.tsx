@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { businessFacts } from "@/data/business-facts";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
   title: "Meet the Team: PADI Certified Instructors & Guides",
@@ -73,6 +74,7 @@ export default function Team() {
       "url": "https://www.murudeshwarscubadive.in/team",
       "name": "Meet the Team: PADI Certified Instructors & Guides",
       "description": "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Murudeshwar Scuba Dive.",
+      "about": BUSINESS_REF,
       "mainEntity": {
         "@type": "ItemList",
         "numberOfItems": members.length,

@@ -2,7 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getAllPosts, getPostBySlug } from "@/data/posts";
+import {
+  getAllPosts,
+  getPostBySlug,
+  getPostLastUpdatedDisplay,
+  toSchemaIsoDate,
+} from "@/data/posts";
+import { BUSINESS_REF } from "@/lib/business-schema";
 
 interface PageProps {
   params: Promise<{
@@ -52,7 +58,7 @@ export async function generateMetadata({
       siteName: "Murudeshwar Scuba Dive",
       images: [
         {
-          url: post.coverImage || "/images/netrani-scuba-cover.png",
+          url: post.coverImage || "/images/netrani-scuba-cover.webp",
           width: 1200,
           height: 630,
           alt: post.title,
@@ -60,15 +66,15 @@ export async function generateMetadata({
       ],
       locale: "en_IN",
       type: "article",
-      publishedTime: post.isoDate || post.date,
-      modifiedTime: post.dateModified || post.isoDate || post.date,
+      publishedTime: toSchemaIsoDate(post.isoDate || post.date),
+      modifiedTime: toSchemaIsoDate(post.dateModified || post.isoDate || post.date),
       authors: post.author ? [post.author.name] : ["Murudeshwar Scuba Dive"],
     },
     twitter: {
       card: "summary_large_image",
       title: pageTitle,
       description: pageDescription,
-      images: [post.coverImage || "/images/netrani-scuba-cover.png"],
+      images: [post.coverImage || "/images/netrani-scuba-cover.webp"],
     },
   };
 }
@@ -494,6 +500,10 @@ export default async function BlogPostPage({ params }: PageProps) {
     return elements;
   };
 
+  const publishedIso = toSchemaIsoDate(post.isoDate || post.date);
+  const modifiedIso = toSchemaIsoDate(post.dateModified || post.isoDate || post.date);
+  const lastUpdatedDisplay = getPostLastUpdatedDisplay(post);
+
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -502,9 +512,9 @@ export default async function BlogPostPage({ params }: PageProps) {
       "url": `https://www.murudeshwarscubadive.in/blog/${slug}`,
       "headline": post.title,
       "description": post.description,
-      "datePublished": post.isoDate || post.date,
-      "dateModified": post.dateModified || post.isoDate || post.date,
-      "image": `https://www.murudeshwarscubadive.in${post.coverImage || "/images/netrani-scuba-cover.png"}`,
+      "datePublished": publishedIso,
+      "dateModified": modifiedIso,
+      "image": `https://www.murudeshwarscubadive.in${post.coverImage || "/images/netrani-scuba-cover.webp"}`,
       "author": post.author
         ? {
             "@type": "Person",
@@ -512,21 +522,9 @@ export default async function BlogPostPage({ params }: PageProps) {
             "jobTitle": post.author.role,
             "url": "https://www.murudeshwarscubadive.in/team",
           }
-        : {
-            "@type": "Organization",
-            "name": "Murudeshwar Scuba Dive",
-            "url": "https://www.murudeshwarscubadive.in",
-          },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.murudeshwarscubadive.in/#organization",
-        "name": "Murudeshwar Scuba Dive",
-        "url": "https://www.murudeshwarscubadive.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.murudeshwarscubadive.in/favicon-32x32.png",
-        },
-      },
+        : BUSINESS_REF,
+      "publisher": BUSINESS_REF,
+      "about": BUSINESS_REF,
       "mainEntityOfPage": `https://www.murudeshwarscubadive.in/blog/${slug}`,
     },
     {
@@ -552,29 +550,6 @@ export default async function BlogPostPage({ params }: PageProps) {
           "item": `https://www.murudeshwarscubadive.in/blog/${slug}`,
         },
       ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Murudeshwar Scuba Dive",
-      "image": "https://www.murudeshwarscubadive.in/images/netrani-scuba-cover.png",
-      "telephone": "+917829975777",
-      "email": "murudeshwar.scuba.dive@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Temple Main Road, Murudeshwar Beach",
-        "addressLocality": "Murudeshwar",
-        "addressRegion": "Karnataka",
-        "postalCode": "581350",
-        "addressCountry": "IN",
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 14.0945,
-        "longitude": 74.4844,
-      },
-      "url": "https://www.murudeshwarscubadive.in",
-      "priceRange": "₹3,500 - ₹4,500",
     },
   ];
 
@@ -606,10 +581,12 @@ export default async function BlogPostPage({ params }: PageProps) {
       <section className="relative w-full min-h-[520px] md:min-h-[620px] flex items-end pb-16 pt-24 overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 z-0">
           <Image
-            src={post.coverImage || "/images/netrani-scuba-cover.png"}
+            src={post.coverImage || "/images/netrani-scuba-cover.webp"}
             alt={`${post.title} - Netrani Island Scuba Diving Karnataka`}
             fill
             priority
+            fetchPriority="high"
+            sizes="100vw"
             className="object-cover object-center transform scale-105 animate-pulse-slow"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-[#00111F]/80 to-black/60" />
@@ -642,6 +619,9 @@ export default async function BlogPostPage({ params }: PageProps) {
             </span>
             <span className="text-xs text-gray-400 font-medium">
               {post.date}
+            </span>
+            <span className="text-xs text-[#00D4FF]/90 font-medium">
+              Last updated: {lastUpdatedDisplay}
             </span>
           </div>
 
@@ -738,8 +718,8 @@ export default async function BlogPostPage({ params }: PageProps) {
                         alt="Dr. Puneeth Rajkumar Scuba Diving at Netrani Island Murudeshwar Prajavani Newspaper Report"
                         width={1080}
                         height={720}
+                        sizes="(max-width: 768px) 100vw, 768px"
                         className="w-full h-auto object-contain rounded-lg shadow-md"
-                        priority
                       />
                     </div>
 
@@ -1021,9 +1001,10 @@ export default async function BlogPostPage({ params }: PageProps) {
       <section className="py-20 bg-gradient-to-b from-[#001c33] to-[#00111F] relative overflow-hidden border-t border-white/10">
         <div className="absolute inset-0 z-0 opacity-20">
           <Image
-            src="/images/group-divers.png"
+            src="/images/group-divers.webp"
             alt="Netrani Scuba Adventure Team"
             fill
+            sizes="100vw"
             className="object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-[#00111F]/90 to-[#001c33]" />
