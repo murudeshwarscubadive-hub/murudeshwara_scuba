@@ -50,13 +50,13 @@ export default function Team() {
       name: "Captain Raghu",
       role: "Lead Boat Captain",
       desc: "With over 15 years of coastal maritime navigation between Murudeshwar beach and Netrani Island, Captain Raghu handles ocean crossings with deep local knowledge of Arabian Sea swells, weather patterns, and safe anchorage.",
-      image: "/images/gallery/gallery-7.jpg",
+      image: "/images/gallery/gallery-7.webp",
     },
     {
       name: "Vikram Shenoy",
       role: "PADI Master Scuba Diver Trainer",
       desc: "With more than 3,000 logged dives, Vikram oversees instructor training, emergency first response protocols, and equipment inspection to ensure every dive adheres to global safety standards.",
-      image: "/images/gallery/gallery-8.jpg",
+      image: "/images/gallery/gallery-8.webp",
     },
     {
       name: "Pooja Hegde",

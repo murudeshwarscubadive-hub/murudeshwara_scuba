@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: "Murudeshwar Scuba Dive",
     images: [
       {
-        url: "/images/group-divers.png",
+        url: "/images/group-divers.webp",
         width: 1200,
         height: 630,
         alt: "Group and corporate scuba diving expeditions at Netrani Island, Murudeshwar",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: "Group & Bulk Scuba Bookings Murudeshwar",
     description:
       "Dedicated boat charters, coordinated rotations, and direct group logistics for Netrani Island scuba diving.",
-    images: ["/images/group-divers.png"],
+    images: ["/images/group-divers.webp"],
   },
 };
 

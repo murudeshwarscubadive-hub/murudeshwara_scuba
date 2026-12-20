@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: "Murudeshwar Scuba Dive",
     images: [
       {
-        url: "/images/murudeshwara/netrani_island_scuba_diving.webp",
+        url: "/images/murudeshwara/netrani_island_scuba_diving-1200.webp",
         width: 1200,
         height: 630,
         alt: "Netrani Island scuba diving underwater photos",
@@ -41,79 +41,79 @@ export const metadata: Metadata = {
     title: "Netrani Underwater Gallery Murudeshwar",
     description:
       "Browse real underwater photos and videos from our daily scuba diving trips at Netrani Island, Murudeshwar.",
-    images: ["/images/murudeshwara/netrani_island_scuba_diving.webp"],
+    images: ["/images/murudeshwara/netrani_island_scuba_diving-1200.webp"],
   },
 };
 
 export default function Gallery() {
   const images = [
     {
-      src: "/images/murudeshwara/murudeshwar_scuba_diving.webp",
+      src: "/images/murudeshwara/murudeshwar_scuba_diving-1200.webp",
       alt: "Scuba diver exploring vibrant coral reef formations at Netrani Island, Murudeshwar",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_scuba_diving.webp",
+      src: "/images/murudeshwara/netrani_island_scuba_diving-1200.webp",
       alt: "PADI certified dive instructor guiding a first-time scuba diver near Netrani coral reefs",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/murudeshwar_diving_experience.webp",
+      src: "/images/murudeshwara/murudeshwar_diving_experience-1200.webp",
       alt: "Scuba divers enjoying an underwater diving experience in the clear waters of Netrani Island",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_coral_reef.webp",
+      src: "/images/murudeshwara/netrani_island_coral_reef-1200.webp",
       alt: "Healthy tropical coral reef ecosystem teeming with coastal marine life around Netrani Island",
       location: "Netrani Coral Reef",
     },
     {
-      src: "/images/murudeshwara/murudeshwar_scuba_diver.webp",
+      src: "/images/murudeshwara/murudeshwar_scuba_diver-1200.webp",
       alt: "Certified scuba diver navigating clear turquoise Arabian Sea waters in Murudeshwar",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_marine_life.webp",
+      src: "/images/murudeshwara/netrani_island_marine_life-1200.webp",
       alt: "Reef fishes and diverse Arabian Sea marine life thriving at Netrani Island sanctuary",
       location: "Marine Life Sanctuary",
     },
     {
-      src: "/images/murudeshwara/murudeshwar_underwater_diving.webp",
+      src: "/images/murudeshwara/murudeshwar_underwater_diving-1200.webp",
       alt: "Deep underwater exploration and clear ocean visibility during a Murudeshwar dive trip",
       location: "Murudeshwar Scuba Dive",
     },
     {
-      src: "/images/murudeshwara/netrani_island_underwater_diving.webp",
+      src: "/images/murudeshwara/netrani_island_underwater_diving-1200.webp",
       alt: "Diver maintaining neutral buoyancy while gliding over underwater rocky pinnacles",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_diving_experience.webp",
+      src: "/images/murudeshwara/netrani_island_diving_experience-1200.webp",
       alt: "First-hand scuba diving experience and 1:1 guided session at Netrani Island",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_sea_diving.webp",
+      src: "/images/murudeshwara/netrani_island_sea_diving-1200.webp",
       alt: "Open-water sea diving expedition with tropical reef fish in Netrani Island waters",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/netrani_island_underwater_photography.webp",
+      src: "/images/murudeshwara/netrani_island_underwater_photography-1200.webp",
       alt: "Free HD underwater photography capturing scuba divers in action at Netrani Island",
       location: "Underwater Photography",
     },
     {
-      src: "/images/murudeshwara/netrani_scuba_diver_underwater.webp",
+      src: "/images/murudeshwara/netrani_scuba_diver_underwater-1200.webp",
       alt: "Close-up of a scuba diver exploring rich coral beds and marine flora off Murudeshwar",
       location: "Netrani Island, Murudeshwar",
     },
     {
-      src: "/images/murudeshwara/scuba_diving_near_murudeshwar.webp",
+      src: "/images/murudeshwara/scuba_diving_near_murudeshwar-1200.webp",
       alt: "Scuba diving excursion near Murudeshwar and Netrani Island with high visibility",
       location: "Murudeshwar Coastal Waters",
     },
     {
-      src: "/images/murudeshwara/GP013752.webp",
+      src: "/images/murudeshwara/GP013752-1200.webp",
       alt: "Action camera capture of scuba diver exploring the underwater world of Netrani Island",
       location: "Netrani Island, Murudeshwar",
     },

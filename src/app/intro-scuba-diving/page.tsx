@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: "Murudeshwar Scuba Dive",
     images: [
       {
-        url: "/images/group-divers.png",
+        url: "/images/group-divers.webp",
         width: 1200,
         height: 630,
         alt: "First-time divers enjoying beginner scuba diving at Netrani Island, Murudeshwar",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Beginner Scuba Diving Murudeshwar: Price & Info",
     description:
       "Beginner-friendly scuba diving package at Netrani Island, Murudeshwar starting at ₹3,500 with 1:1 guidance and free HD media.",
-    images: ["/images/group-divers.png"],
+    images: ["/images/group-divers.webp"],
   },
 };
 

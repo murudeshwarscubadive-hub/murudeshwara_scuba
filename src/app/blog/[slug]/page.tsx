@@ -714,7 +714,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
                     <div className="relative w-full bg-white p-2 sm:p-4">
                       <Image
-                        src="/images/puneeth-rajkumar-netrani.png"
+                        src="/images/puneeth-rajkumar-netrani-715.webp"
                         alt="Dr. Puneeth Rajkumar Scuba Diving at Netrani Island Murudeshwar Prajavani Newspaper Report"
                         width={1080}
                         height={720}

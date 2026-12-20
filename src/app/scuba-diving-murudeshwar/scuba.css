@@ -1681,7 +1681,7 @@
 }
 
 .netrani-hero {
-    background: linear-gradient(90deg, #00111Fe6 0%, #00111Fbd 45%, #00111F47 100%), linear-gradient(180deg, #00111F14 0%, #00111Fd1 100%), image-set(url(/images/netrani-scuba-cover.png) type("image/png")) center / cover no-repeat;
+    background: linear-gradient(90deg, #00111Fe6 0%, #00111Fbd 45%, #00111F47 100%), linear-gradient(180deg, #00111F14 0%, #00111Fd1 100%), image-set(url(/images/netrani-scuba-cover.webp) type("image/webp")) center / cover no-repeat;
 }
 
 .netrani-hero:after {
@@ -1964,7 +1964,7 @@
 
 @media (max-width:640px) {
     .netrani-hero {
-        background: linear-gradient(180deg, #00111Fd6 0%, #00111Fbd 48%, #00111Feb 100%), image-set(url(/images/netrani-scuba-cover.png) type("image/png")) 38% center / cover no-repeat;
+        background: linear-gradient(180deg, #00111Fd6 0%, #00111Fbd 48%, #00111Feb 100%), image-set(url(/images/netrani-scuba-cover.webp) type("image/webp")) 38% center / cover no-repeat;
     }
     .netrani-hero .service-hero__inner {
         text-align: center;

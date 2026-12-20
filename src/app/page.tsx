@@ -1466,7 +1466,7 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10 md:col-span-2 md:row-span-2">
               <Image
                 alt="First-time scuba diver experiencing Netrani Island coral reef with certified dive guide"
-                src="/images/optimized/murudeshwara/netrani_island_scuba_diving.webp"
+                src="/images/optimized/murudeshwara/netrani_island_scuba_diving-1600.webp"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 100vw, 66vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
@@ -1485,7 +1485,7 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Scuba diver recording underwater memories during a guided Netrani Island dive"
-                src="/images/optimized/murudeshwara/murudeshwar_scuba_diving.webp"
+                src="/images/optimized/murudeshwara/murudeshwar_scuba_diving-1200.webp"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
@@ -1504,7 +1504,7 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Diver practicing calm buoyancy and breathing among Netrani reef fish"
-                src="/images/optimized/murudeshwara/netrani_island_coral_reef.webp"
+                src="/images/optimized/murudeshwara/netrani_island_coral_reef-1600.webp"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"
@@ -1523,7 +1523,7 @@ export default function Home() {
             <div className="relative group overflow-hidden rounded-2xl border border-white/10">
               <Image
                 alt="Pufferfish swimming near rocky coral formations at Netrani Island, Murudeshwar"
-                src="/images/optimized/murudeshwara/netrani_island_marine_life.webp"
+                src="/images/optimized/murudeshwara/netrani_island_marine_life-1600.webp"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"

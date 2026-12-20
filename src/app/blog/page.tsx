@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "Murudeshwar Scuba Dive",
     images: [
       {
-        url: "/images/netrani-scuba-cover.png",
+        url: "/images/netrani-scuba-cover.webp",
         width: 1200,
         height: 630,
         alt: "Murudeshwar Scuba Guides and Journal",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: "Murudeshwar Scuba Guides (2026)",
     description:
       "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
-    images: ["/images/netrani-scuba-cover.png"],
+    images: ["/images/netrani-scuba-cover.webp"],
   },
 };
 
