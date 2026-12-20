@@ -1955,7 +1955,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "readTime": "12 min read",
     "date": "22 Aug 2026",
-    "coverImage": "/images/blog/gokarna-murudeshwar.jpg",
+    "coverImage": "/images/blog/murudeshwar-dive-boat-departure.jpg",
     "faq": [
       {
         "question": "What is the distance between Gokarna and Murudeshwar?",
@@ -2004,7 +2004,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "readTime": "12 min read",
     "date": "22 Aug 2026",
-    "coverImage": "/images/blog/bangalore-murudeshwar.jpg",
+    "coverImage": "/images/optimized/hero.webp",
     "faq": [
       {
         "question": "What is the distance between Bangalore and Murudeshwar?",
@@ -2053,7 +2053,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "readTime": "12 min read",
     "date": "22 Aug 2026",
-    "coverImage": "/images/blog/murudeshwar-itinerary.jpg",
+    "coverImage": "/images/blog/netrani-coral-reef-fish.jpg",
     "faq": [
       {
         "question": "Is 2 days enough to visit Murudeshwar?",
@@ -2102,7 +2102,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "readTime": "12 min read",
     "date": "22 Aug 2026",
-    "coverImage": "/images/blog/places-near-murudeshwar.jpg",
+    "coverImage": "/images/blog/snorkelling-fish-netrani.webp",
     "faq": [
       {
         "question": "What is the best tourist place near Murudeshwar?",

@@ -62,7 +62,7 @@ export default function Team() {
       name: "Pooja Hegde",
       role: "PADI Scuba Instructor",
       desc: "Guiding first-time and beginner divers at Netrani across 5 active seasons, Pooja's patient orientation and reassuring underwater guidance help even hesitant non-swimmers dive with total confidence.",
-      image: "/images/gallery/gallery-9.jpg",
+      image: "/images/gallery/gallery-1.webp",
     },
   ];
 
