@@ -402,7 +402,7 @@ export default function NetraniScubaDiving() {
         }}
       />
       {/* Hero Banner Section */}
-      <section className="relative h-[70vh] w-full bg-[#00111F] pt-24">
+      <section className="relative min-h-[70vh] md:h-[70vh] w-full bg-[#00111F] pt-[calc(141px+env(safe-area-inset-top))] md:pt-24 flex flex-col justify-end">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/netrani-diver.webp"
@@ -416,7 +416,7 @@ export default function NetraniScubaDiving() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-[#00111F]/30 to-transparent"></div>
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(0,212,255,0.15)_0%,transparent_60%)] animate-light-rays mix-blend-screen pointer-events-none z-1"></div>
         </div>
-        <div className="absolute inset-0 flex flex-col justify-end pb-12 px-6 max-w-[1200px] mx-auto relative z-10 space-y-4">
+        <div className="w-full pb-12 px-6 max-w-[1200px] mx-auto relative z-10 space-y-4">
           <span className="text-[#00D4FF] font-bold uppercase tracking-widest text-xs font-display">
             Signature Ocean Experience
           </span>

@@ -569,7 +569,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   }
 
   return (
-    <main className="min-h-screen bg-[#00111F] text-white selection:bg-[#00D4FF] selection:text-black font-sans overflow-x-hidden pt-20 md:pt-24">
+    <main className="min-h-screen bg-[#00111F] text-white selection:bg-[#00D4FF] selection:text-black font-sans overflow-x-hidden pt-0 md:pt-24">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -578,7 +578,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       />
 
       {/* Cinematic Hero Section */}
-      <section className="relative w-full min-h-[520px] md:min-h-[620px] flex items-end pb-16 pt-24 overflow-hidden border-b border-white/10">
+      <section className="relative w-full min-h-[520px] md:min-h-[620px] flex items-end pb-16 pt-[calc(141px+env(safe-area-inset-top))] md:pt-24 overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 z-0">
           <Image
             src={post.coverImage || "/images/netrani-scuba-cover.webp"}

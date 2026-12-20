@@ -312,7 +312,7 @@ export default function Home() {
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 w-full flex-1 flex flex-col justify-center px-6 md:px-12 max-w-[1600px] mx-auto pt-28 pb-20 md:pt-36 md:pb-28">
+        <div className="relative z-10 w-full flex-1 flex flex-col justify-center px-6 md:px-12 max-w-[1600px] mx-auto pt-[calc(141px+env(safe-area-inset-top))] pb-20 md:pt-36 md:pb-28">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-12 items-center">
             <div className="lg:col-span-7 xl:col-span-7 space-y-4 md:space-y-5">
             <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-full text-[10px] md:text-xs font-semibold uppercase tracking-[0.25em] text-[#00D4FF] backdrop-blur-md">
