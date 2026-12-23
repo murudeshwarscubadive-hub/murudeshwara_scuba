@@ -2,11 +2,11 @@
   "faqItems": [
     {
       "question": "What is the Netrani Island scuba diving price from Murudeshwar?",
-      "answer": "A current public Murudeshwar operator example starts a beginner plan at ₹3,500 and lists another plan at ₹4,500. Use ₹3,500-₹4,500 as a comparison range, not a universal tariff; boat ride, meals, media, dive time and other inclusions differ by operator and plan."
+      "answer": "Our beginner scuba dive plan starts at ₹3,500 and our extended plan is ₹4,500. Use ₹3,500-₹4,500 as a comparison range, not a universal tariff; boat ride, meals, media, dive time and other inclusions differ by package and plan."
     },
     {
       "question": "Do I need to know swimming for scuba diving in Murudeshwar?",
-      "answer": "A previous scuba certification is not required for PADI Discover Scuba Diving, but a blanket 'no swimming needed' promise is misleading. Participants must meet the operator's health and water-comfort requirements, complete the briefing and skills, and follow the instructor. Ask for an individual assessment before paying."
+      "answer": "A previous scuba certification is not required for PADI Discover Scuba Diving, but a blanket 'no swimming needed' promise is misleading. Participants must meet our health and water-comfort requirements, complete the briefing and skills, and follow the instructor. Ask for an individual assessment before paying."
     },
     {
       "question": "Is scuba diving at Netrani Island safe?",
@@ -26,7 +26,7 @@
     },
     {
       "question": "What should I confirm before paying for Netrani scuba diving?",
-      "answer": "Confirm the final per-person price, boat ride inclusion, equipment, instructor support, photos/videos, reporting point, age or health eligibility, weather policy, and whether the operator is suitable for beginners or non-swimmers."
+      "answer": "Confirm the final per-person price, boat ride inclusion, equipment, instructor support, photos/videos, reporting point, age or health eligibility, weather policy, and how we support beginners or non-swimmers."
     },
     {
       "question": "How long is the scuba diving trip to Netrani Island?",
@@ -34,7 +34,7 @@
     },
     {
       "question": "What is the best time for Netrani Island scuba diving?",
-      "answer": "October to May is a useful broad planning window, but no universal operator calendar or visibility guarantee was found. Monsoon access may be restricted, and the operator or captain must confirm whether the trip can run safely on the day."
+      "answer": "October to May is a useful broad planning window, but no fixed calendar or visibility guarantee can be made. Monsoon access may be restricted, and our team or boat captain must confirm whether the trip can run safely on the day."
     },
     {
       "question": "What should I carry for scuba diving in Murudeshwar?",
@@ -50,15 +50,15 @@
     },
     {
       "question": "Is pickup included for scuba diving bookings?",
-      "answer": "Pickup depends on the selected operator, your stay and the written package. First obtain the exact meeting-point pin and reporting time, then compare the operator's pickup or a separately priced local taxi."
+      "answer": "Pickup depends on your stay and the written package. First obtain our exact meeting-point pin and reporting time, then compare our arranged pickup or a separately priced local taxi."
     },
     {
       "question": "What is the contact number for Murudeshwar scuba diving booking?",
-      "answer": "For Murudeshwar scuba diving booking support, call +91 78299 75777 or WhatsApp +91 74063 29777. Share your date, number of people, swimming comfort, and whether you need boat-only, snorkeling, or scuba."
+      "answer": "To book Murudeshwar scuba diving with us, call +91 78299 75777 or WhatsApp +91 74063 29777. Share your date, number of people, swimming comfort, and whether you need boat-only, snorkeling, or scuba."
     },
     {
       "question": "What happens if Netrani scuba diving is cancelled due to weather?",
-      "answer": "Netrani scuba diving depends on sea and weather conditions. If the operator pauses trips for safety, we help you check the next suitable slot, reschedule where possible, or choose an alternate Murudeshwar plan. Refund or adjustment terms depend on the confirmed operator policy, so ask before paying."
+      "answer": "Netrani scuba diving depends on sea and weather conditions. If we pause trips for safety, our team helps you check the next suitable slot, reschedule where possible, or choose an alternate Murudeshwar plan. Refund or adjustment terms depend on the confirmed booking policy, so ask before paying."
     }
   ],
   "breadcrumbList": {
@@ -221,7 +221,7 @@
     },
     {
       "proofPoint": "Weather and sea policy",
-      "confirm": "Reschedule, alternate slot, refund or adjustment rule for that operator",
+      "confirm": "Reschedule, alternate slot, refund or adjustment rule for your booking",
       "why": "Netrani trips depend on sea conditions and safety decisions"
     },
     {
@@ -380,7 +380,7 @@
     },
     {
       "label": "Trip type",
-      "value": "Allow much of the day; get the operator's written schedule"
+      "value": "Allow much of the day; get our written schedule"
     },
     {
       "label": "Boat ride",
@@ -565,12 +565,12 @@
     {
       "icon": "ri-heart-pulse-line",
       "title": "Medical conditions:",
-      "desc": "If you have asthma, recent surgery, pregnancy, medication questions, or heart/lung issues, complete the medical form and seek a physician's clearance when required; booking support cannot approve fitness to dive."
+      "desc": "If you have asthma, recent surgery, pregnancy, medication questions, or heart/lung issues, complete the medical form and seek a physician's clearance when required; our booking team cannot approve fitness to dive."
     },
     {
       "icon": "ri-parent-line",
       "title": "Kids:",
-      "desc": "PADI's DSD minimum age is 10, and our trips follow an age range of 10 to 60 years. The operator may be stricter, and guardian consent, medical screening, skills and suitable conditions still apply."
+      "desc": "PADI's DSD minimum age is 10, and our trips follow an age range of 10 to 60 years. We may apply stricter checks, and guardian consent, medical screening, skills and suitable conditions still apply."
     },
     {
       "icon": "ri-cloud-windy-line",
@@ -589,23 +589,23 @@
     },
     {
       "title": "Equipment checks:",
-      "desc": "They check mask fit and regulator comfort before starting."
+      "desc": "Our instructors check mask fit and regulator comfort before starting."
     },
     {
       "title": "Responsible decisions:",
-      "desc": "They do not promise a “guaranteed” underwater time regardless of conditions."
+      "desc": "We do not promise a “guaranteed” underwater time regardless of conditions."
     },
     {
       "title": "Comfort over speed:",
-      "desc": "They allow extra time for breathing practice for non-swimmers."
+      "desc": "Our team allows extra time for breathing practice for non-swimmers."
     }
   ],
   "scheduleSteps": [
-    { "title": "Reporting", "text": "at the time and meeting point stated by your operator" },
+    { "title": "Reporting", "text": "at the time and meeting point we state in your confirmation" },
     { "title": "Boat ride", "text": "to Netrani Island (Pigeon Island)" },
     { "title": "Training", "text": "and shallow-water practice with instructor" },
     { "title": "Guided dive", "text": "(time varies by conditions and package)" },
-    { "title": "Return", "text": "at the operator's condition-dependent estimate" }
+    { "title": "Return", "text": "at our condition-dependent estimate" }
   ],
   "packingList": {
     "carry": [
