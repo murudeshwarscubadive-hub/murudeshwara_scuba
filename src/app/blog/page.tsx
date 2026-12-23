@@ -216,10 +216,11 @@ export default function BlogListing() {
               >
                 <div className="relative h-52 overflow-hidden">
                   <Image
-                    src={post.coverImage || "/images/netrani-diver.webp"}
+                    src={post.coverImage || "/images/optimized/netrani-diver.webp"}
                     alt={post.title}
                     fill
-                    priority={idx === 0}
+                    priority={idx < 3}
+                    loading={idx < 3 ? "eager" : "lazy"}
                     fetchPriority={idx === 0 ? "high" : undefined}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-[1200ms] group-hover:scale-105"

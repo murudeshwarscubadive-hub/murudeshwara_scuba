@@ -1001,7 +1001,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       <section className="py-20 bg-gradient-to-b from-[#001c33] to-[#00111F] relative overflow-hidden border-t border-white/10">
         <div className="absolute inset-0 z-0 opacity-20">
           <Image
-            src="/images/group-divers.webp"
+            src="/images/optimized/group-divers.webp"
             alt="Netrani Scuba Adventure Team"
             fill
             sizes="100vw"

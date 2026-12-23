@@ -102,6 +102,15 @@ export default function RootLayout({
     >
       <head>
         <link
+          rel="preconnect"
+          href="https://cdn.jsdelivr.net"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+        />
+        <link
           rel="alternate"
           type="text/plain"
           href="/llms.txt"
