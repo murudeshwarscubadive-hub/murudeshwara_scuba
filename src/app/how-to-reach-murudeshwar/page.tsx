@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
@@ -184,7 +185,7 @@ export default function HowToReach() {
                   {mode.icon}
                 </div>
                 <div className="space-y-2">
-                  <h3 className="text-xl font-bold text-white font-display uppercase tracking-wider">{mode.title}</h3>
+                  <h2 className="text-xl font-bold text-white font-display uppercase tracking-wider">{mode.title}</h2>
                   <p className="text-gray-400 leading-relaxed font-medium text-sm md:text-base">
                     {mode.desc}
                   </p>
@@ -204,9 +205,9 @@ export default function HowToReach() {
             </p>
             <div className="bg-black/30 border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row justify-between items-center gap-6">
               <div>
-                <h4 className="text-lg font-bold text-white mb-1 font-display">
+                <h3 className="text-lg font-bold text-white mb-1 font-display">
                   Murudeshwar Scuba Dive
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-400 font-medium">
                   Temple Main Road, Murudeshwar, Karnataka 581350
                 </p>
@@ -219,6 +220,20 @@ export default function HowToReach() {
               >
                 Open Google Maps
               </a>
+            </div>
+            <div className="flex flex-wrap gap-3 pt-2 text-xs">
+              <Link
+                href="/blog/scuba-diving-near-mangalore"
+                className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-white hover:bg-white hover:text-black transition-colors"
+              >
+                Mangalore to Murudeshwar Guide
+              </Link>
+              <Link
+                href="/blog/goa-to-murudeshwar-scuba-diving"
+                className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-white hover:bg-white hover:text-black transition-colors"
+              >
+                Goa to Murudeshwar Guide
+              </Link>
             </div>
           </div>
         </div>

@@ -2,7 +2,7 @@
   "faqItems": [
     {
       "question": "What is the Netrani Island scuba diving price from Murudeshwar?",
-      "answer": "A current public Murudeshwar operator example starts a beginner plan at ₹3,499 and lists another plan at ₹4,499. Use ₹3,500-₹4,500 as a comparison range, not a universal tariff; boat ride, meals, media, dive time and other inclusions differ by operator and plan."
+      "answer": "A current public Murudeshwar operator example starts a beginner plan at ₹3,500 and lists another plan at ₹4,500. Use ₹3,500-₹4,500 as a comparison range, not a universal tariff; boat ride, meals, media, dive time and other inclusions differ by operator and plan."
     },
     {
       "question": "Do I need to know swimming for scuba diving in Murudeshwar?",
@@ -30,7 +30,7 @@
     },
     {
       "question": "How long is the scuba diving trip to Netrani Island?",
-      "answer": "Plan for a substantial part of the day, but there is no verified universal 7:30 AM-4:30 PM timetable or 1.5-hour boat duration. Reporting time, sailing time and return vary by operator, departure point, sea conditions and group operations; use the written schedule for your date."
+      "answer": "Plan for a substantial part of the day. Netrani Island is approximately 19 km offshore with a 60–75 minute boat crossing each way, while exact reporting time, sailing time and return vary by sea conditions and group operations; use the written schedule for your date."
     },
     {
       "question": "What is the best time for Netrani Island scuba diving?",
@@ -42,7 +42,7 @@
     },
     {
       "question": "Is there an age limit for Netrani scuba diving?",
-      "answer": "PADI lists 10 as the minimum age for Discover Scuba Diving. We may apply stricter safety checks, and a child still needs guardian consent, medical screening, suitable conditions and the ability to complete required skills. Confirm the exact programme with us before paying."
+      "answer": "PADI lists 10 as the minimum age for Discover Scuba Diving, and our trips follow an age range of 10 to 60 years. We may apply stricter safety checks, and a child still needs guardian consent, medical screening, suitable conditions and the ability to complete required skills. Confirm the exact programme with us before paying."
     },
     {
       "question": "Can I scuba dive if I wear glasses?",
@@ -54,7 +54,7 @@
     },
     {
       "question": "What is the contact number for Murudeshwar scuba diving booking?",
-      "answer": "For Murudeshwar scuba diving booking support, call or WhatsApp +91 78299 75777. Share your date, number of people, swimming comfort, and whether you need boat-only, snorkeling, or scuba."
+      "answer": "For Murudeshwar scuba diving booking support, call +91 78299 75777 or WhatsApp +91 74063 29777. Share your date, number of people, swimming comfort, and whether you need boat-only, snorkeling, or scuba."
     },
     {
       "question": "What happens if Netrani scuba diving is cancelled due to weather?",
@@ -103,7 +103,7 @@
       "url": "https://www.murudeshwarscubadive.in/images/netrani-diver.webp"
     },
     "datePublished": "2024-01-01",
-    "dateModified": "2026-08-09"
+    "dateModified": "2026-12-23"
   },
   "service": {
     "@context": "https://schema.org",
@@ -177,7 +177,7 @@
       "priceCurrency": "INR",
       "lowPrice": "3500",
       "highPrice": "4500",
-      "offerCount": "4",
+      "offerCount": "2",
       "seller": {
         "@id": "https://www.murudeshwarscubadive.in/#business"
       },
@@ -325,7 +325,7 @@
         "No scuba briefing needed",
         "Good for mixed groups"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20boat-only%20Netrani%20trip%20details.",
+      "ctaLink": "https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details.",
       "ctaText": "Ask Boat Option"
     },
     {
@@ -339,7 +339,7 @@
         "Life jacket support",
         "Lower spend than scuba"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20Netrani%20snorkeling%20timings%20and%20price.",
+      "ctaLink": "https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details.",
       "ctaText": "Check Snorkeling"
     },
     {
@@ -353,7 +353,7 @@
         "Confirm supervision and skills",
         "Confirm media deliverables"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving",
+      "ctaLink": "https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details.",
       "ctaText": "Check Scuba Slot",
       "featured": true,
       "ctaSubtext": "For eligible beginners after health and water-comfort checks."
@@ -369,7 +369,7 @@
         "PADI course options",
         "Certification-dependent"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20fun-dive%20and%20PADI%20course%20options%20for%20Netrani.",
+      "ctaLink": "https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details.",
       "ctaText": "Ask Advanced Options"
     }
   ],
@@ -439,7 +439,7 @@
     {
       "href": "https://blog.padi.com/discover-scuba-diving-faqs/",
       "linkText": "PADI's Discover Scuba Diving FAQ",
-      "text": "supports the minimum age of 10, water-comfort requirement and medical questionnaire. It does not approve a specific Netrani participant or operator."
+      "text": "supports the minimum age of 10, with our trips accommodating ages 10 to 60, water-comfort requirement and medical questionnaire. It does not approve a specific Netrani participant or operator."
     },
     {
       "href": "https://karnatakatourism.org/en/destinations/gokarna",
@@ -570,7 +570,7 @@
     {
       "icon": "ri-parent-line",
       "title": "Kids:",
-      "desc": "PADI's DSD minimum age is 10. The operator may be stricter, and guardian consent, medical screening, skills and suitable conditions still apply."
+      "desc": "PADI's DSD minimum age is 10, and our trips follow an age range of 10 to 60 years. The operator may be stricter, and guardian consent, medical screening, skills and suitable conditions still apply."
     },
     {
       "icon": "ri-cloud-windy-line",

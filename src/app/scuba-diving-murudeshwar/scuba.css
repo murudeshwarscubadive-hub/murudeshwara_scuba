@@ -1131,21 +1131,15 @@
     }
 }
 
-@media (max-width:768px) {
+@media (max-width:767px) {
     .service-hero--offset {
-        margin-top: 2.5rem;
+        margin-top: 0;
+        padding-top: calc(141px + env(safe-area-inset-top));
     }
     .service-hero {
         border-radius: .85rem .85rem 1.5rem 1.5rem;
         width: calc(100% - 1rem);
         max-width: calc(100% - 1rem);
-    }
-}
-
-@media (max-width:767px) {
-    .service-hero--offset {
-        margin-top: 0;
-        padding-top: calc(141px + env(safe-area-inset-top));
     }
 }
 

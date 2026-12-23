@@ -31,9 +31,9 @@ export default function Footer() {
         {/* Newsletter Section */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-12 pb-16 border-b border-white/10">
           <div className="w-full lg:w-1/2 max-w-xl">
-            <h3 className="text-3xl md:text-4xl font-black uppercase mb-3 tracking-wider font-display text-white">
+            <h2 className="text-3xl md:text-4xl font-black uppercase mb-3 tracking-wider font-display text-white">
               Stay Updated
-            </h3>
+            </h2>
             <p className="text-gray-400 mb-6 font-medium text-sm md:text-base">
               Get seasonal updates on <strong className="text-white">Netrani diving</strong> conditions, sea visibility, and advance booking slots.
             </p>
@@ -84,9 +84,9 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
+            <h3 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
               Helpful Links
-            </h4>
+            </h3>
             <ul className="space-y-3.5 text-sm text-gray-400 font-medium">
               <li>
                 <Link href="/contact" className="hover:text-[#00D4FF] transition-colors">
@@ -177,9 +177,9 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
+            <h3 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
               Dive Links
-            </h4>
+            </h3>
             <ul className="space-y-3.5 text-sm text-gray-400 font-medium">
               <li>
                 <Link href="/" className="hover:text-[#00D4FF] transition-colors">
@@ -220,9 +220,9 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
+            <h3 className="font-bold text-xs uppercase tracking-[0.2em] font-display text-white mb-6">
               Visit Us
-            </h4>
+            </h3>
             <ul className="space-y-4 text-sm text-gray-400 font-medium">
               <li className="flex items-center gap-3">
                 <svg
@@ -326,9 +326,9 @@ export default function Footer() {
         {/* Explore Guides & Resources */}
         <div className="pt-10 mt-8 border-t border-white/10">
           <div className="flex items-center justify-between mb-4">
-            <h4 className="text-xs font-bold uppercase tracking-[0.2em] font-display text-white/90">
+            <h3 className="text-xs font-bold uppercase tracking-[0.2em] font-display text-white/90">
               Explore Guides &amp; Resources
-            </h4>
+            </h3>
             <Link
               href="/blog"
               className="text-xs font-semibold text-[#00D4FF] hover:text-white transition-colors uppercase tracking-wider"

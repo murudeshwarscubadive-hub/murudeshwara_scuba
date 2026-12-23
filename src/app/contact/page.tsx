@@ -4,7 +4,7 @@ import { businessFacts } from "@/data/business-facts";
 import { BUSINESS_REF, getBusinessSchema } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
-  title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & WhatsApp",
+  title: "Contact Murudeshwar Scuba Dive: Direct Phone & WhatsApp",
   description:
     "Get the direct Murudeshwar scuba diving contact number, WhatsApp desk, map directions, and reporting location details for Netrani Island bookings.",
   keywords: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "https://www.murudeshwarscubadive.in/contact",
   },
   openGraph: {
-    title: "Contact Murudeshwar Scuba Dive: Direct Phone Number & WhatsApp",
+    title: "Contact Murudeshwar Scuba Dive: Direct Phone & WhatsApp",
     description:
       "Get the direct Murudeshwar scuba diving contact number, WhatsApp desk, map directions, and reporting location details for Netrani Island bookings.",
     url: "https://www.murudeshwarscubadive.in/contact",

@@ -4,7 +4,7 @@ import { businessFacts } from "@/data/business-facts";
 import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
-  title: "Group & Bulk Scuba Diving in Murudeshwar: College & Corporate Packages",
+  title: "Group & Bulk Scuba Diving Murudeshwar: Boat & Trip Plans",
   description:
     "Organizing a group dive trip to Netrani Island? Dedicated boat charters and coordinated dive logistics for families, colleges, offices, and friend groups.",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     canonical: "https://www.murudeshwarscubadive.in/bulk-scuba-booking",
   },
   openGraph: {
-    title: "Group & Bulk Scuba Diving in Murudeshwar: College & Corporate Packages",
+    title: "Group & Bulk Scuba Diving Murudeshwar: Boat & Trip Plans",
     description:
       "Organizing a group dive trip to Netrani Island? Dedicated boat charters and coordinated dive logistics for families, colleges, offices, and friend groups.",
     url: "https://www.murudeshwarscubadive.in/bulk-scuba-booking",
@@ -357,6 +357,10 @@ export default function BulkBooking() {
               Planning a Netrani Island trip with your family, college batch, office team, or friend group? {groupPriceCopy} You can also review our{" "}
               <Link href="/netrani-scuba-diving" className="text-[#00D4FF] underline hover:text-white">
                 full Netrani scuba package details
+              </Link>{" "}
+              or our{" "}
+              <Link href="/blog/murudeshwar-scuba-diving-with-family" className="text-[#00D4FF] underline hover:text-white">
+                family diving guide
               </Link>{" "}
               before enquiring.
             </p>

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy: Murudeshwar Scuba Dive",
   description:
-    "Learn how we collect, store, and protect your information when booking scuba diving packages.",
+    "Learn how Murudeshwar Scuba Dive collects, stores, and protects your personal contact and booking details for Netrani Island scuba diving trips.",
   keywords: [
     "murudeshwar scuba dive privacy policy",
     "netrani scuba booking privacy",
@@ -14,17 +14,26 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Privacy Policy: Murudeshwar Scuba Dive",
     description:
-      "Learn how we collect, store, and protect your information when booking scuba diving packages.",
+      "Learn how Murudeshwar Scuba Dive collects, stores, and protects your personal contact and booking details for Netrani Island scuba diving trips.",
     url: "https://www.murudeshwarscubadive.in/privacy-policy",
     siteName: "Murudeshwar Scuba Dive",
+    images: [
+      {
+        url: "/images/optimized/hero.webp",
+        width: 1200,
+        height: 630,
+        alt: "Murudeshwar Scuba Dive Netrani Island",
+      },
+    ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Privacy Policy - Murudeshwar Scuba Dive",
     description:
-      "Learn how we collect, store, and protect your information when booking scuba diving packages.",
+      "Learn how Murudeshwar Scuba Dive collects, stores, and protects your personal contact and booking details for Netrani Island scuba diving trips.",
+    images: ["/images/optimized/hero.webp"],
   },
 };
 

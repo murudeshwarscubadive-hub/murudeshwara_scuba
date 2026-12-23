@@ -319,7 +319,7 @@ export default function Home() {
               <span className="w-1.5 h-1.5 rounded-full bg-[#00D4FF] animate-pulse"></span>
               Premier Netrani Coral Reef Adventures • Murudeshwar, Karnataka
             </div>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] xl:text-[5rem] font-black text-white uppercase tracking-tight font-display drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)] leading-[0.92]">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] xl:text-[5rem] font-black text-white uppercase tracking-tight font-display drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)] leading-[1.05]">
               Scuba Diving in <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-100 to-gray-400">Murudeshwar</span>
             </h1>
@@ -404,9 +404,9 @@ export default function Home() {
             <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 no-scrollbar -mx-6 px-6">
               <div className="snap-center shrink-0 w-[85vw] bg-white/[0.02] backdrop-blur-md border border-white/10 rounded-2xl p-6 flex flex-col justify-between shadow-2xl">
                 <div>
-                  <h3 className="text-[#00D4FF] font-bold uppercase tracking-wider text-[10px] mb-1">
+                  <p className="text-[#00D4FF] font-bold uppercase tracking-wider text-[10px] mb-1">
                     Signature Package
-                  </h3>
+                  </p>
                   <h2 className="text-xl font-black text-white uppercase leading-tight mb-2 font-display">
                     Netrani Island <br />
                     Deep Dive
@@ -433,9 +433,9 @@ export default function Home() {
 
               <div className="snap-center shrink-0 w-[85vw] bg-white/[0.02] backdrop-blur-md border border-[#00D4FF]/30 rounded-2xl p-6 flex flex-col justify-between shadow-2xl">
                 <div>
-                  <h3 className="text-amber-400 font-bold uppercase tracking-wider text-[10px] mb-1">
+                  <p className="text-amber-400 font-bold uppercase tracking-wider text-[10px] mb-1">
                     Extended Experience
-                  </h3>
+                  </p>
                   <h2 className="text-xl font-black text-white uppercase leading-tight mb-2 font-display">
                     Netrani Island <br />
                     Extended Dive
@@ -480,9 +480,9 @@ export default function Home() {
         <div className="hidden md:block absolute bottom-0 left-0 w-full z-20 bg-[#00111F]/70 backdrop-blur-lg border-t border-white/10">
           <div className="max-w-[1600px] mx-auto px-6 md:px-12 h-20 md:h-24 flex items-center justify-between gap-4">
             <div>
-              <h3 className="text-white text-base md:text-lg font-bold tracking-wide font-display">
+              <p className="text-white text-base md:text-lg font-bold tracking-wide font-display">
                 Guided Netrani Island Diving &amp; Marine Excursions
-              </h3>
+              </p>
             </div>
             <div className="flex items-center gap-8 justify-end">
               <div className="flex items-center gap-3">
@@ -1643,12 +1643,12 @@ export default function Home() {
 
         <div className="max-w-[1400px] mx-6 md:mx-auto bg-gradient-to-br from-[#002B5B] to-[#00111F] border border-white/10 rounded-3xl p-8 md:p-16 flex flex-col lg:flex-row items-center justify-between relative overflow-hidden shadow-2xl">
           <div className="relative z-10 lg:w-1/2 pb-8 lg:pb-0 space-y-6">
-            <h2 className="text-4xl md:text-6xl font-black text-white uppercase leading-[0.9] tracking-tighter font-display drop-shadow-xl">
+            <h2 className="text-4xl md:text-6xl font-black text-white uppercase leading-[1.05] tracking-tighter font-display drop-shadow-xl">
               Ready to Explore <br />
               Netrani Island?
             </h2>
             <p className="text-gray-300 text-sm md:text-base max-w-md leading-relaxed font-medium">
-              Reserve your scuba diving slot with a simple advance deposit of ₹500 per person. Have questions about sea conditions, boat timings, or custom group bookings? Our dive coordinator is available daily from 8:00 AM to 8:00 PM to help you plan.
+              Reserve your scuba diving slot with a simple advance deposit of ₹500 per person. Have questions about sea conditions, boat timings, or custom group bookings? Our dive coordinator is available to help you plan.
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <a
