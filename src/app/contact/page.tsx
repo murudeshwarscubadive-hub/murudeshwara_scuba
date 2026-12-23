@@ -105,10 +105,7 @@ export default function Contact() {
       <section className="pb-16 px-6 relative z-10">
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
           {/* Card 1: Call */}
-          <a
-            href="tel:+917829975777"
-            className="group bg-[#00D4FF] rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.02] shadow-[0_15px_40px_rgba(0,212,255,0.15)] hover:shadow-[0_20px_50px_rgba(0,212,255,0.25)]"
-          >
+          <div className="group bg-[#00D4FF] rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.02] shadow-[0_15px_40px_rgba(0,212,255,0.15)] hover:shadow-[0_20px_50px_rgba(0,212,255,0.25)]">
             <div className="w-20 h-20 bg-black/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-all duration-300">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -127,14 +124,26 @@ export default function Contact() {
               </svg>
             </div>
             <h2 className="text-xl font-bold text-black mb-2 uppercase leading-snug tracking-wider font-display">Call Us</h2>
-            <p className="text-black text-xl sm:text-2xl font-black mb-1 leading-snug font-display">
+            <a
+              href="tel:+917829975777"
+              className="text-black text-xl sm:text-2xl font-black mb-1 leading-snug font-display hover:underline"
+            >
               +91 78299 75777
-            </p>
+            </a>
+            <a
+              href="tel:+917349142750"
+              className="text-black text-xl sm:text-2xl font-black mb-1 leading-snug font-display hover:underline"
+            >
+              +91 73491 42750
+            </a>
             <p className="text-black/75 text-sm font-semibold uppercase tracking-wider">Direct desk &amp; slot booking</p>
-            <span className="mt-6 bg-black text-white font-bold py-3 px-8 rounded-full text-xs uppercase tracking-widest transition-colors font-display shadow-lg">
+            <a
+              href="tel:+917829975777"
+              className="mt-6 bg-black text-white font-bold py-3 px-8 rounded-full text-xs uppercase tracking-widest transition-colors font-display shadow-lg hover:bg-black/85"
+            >
               Call Now →
-            </span>
-          </a>
+            </a>
+          </div>
 
           {/* Card 2: WhatsApp */}
           <a

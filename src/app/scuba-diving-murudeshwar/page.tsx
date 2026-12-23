@@ -113,9 +113,9 @@ export default function ScubaDivingMurudeshwar() {
             <h1 className="service-hero__title">Scuba Diving in Murudeshwar from ₹3,500: Netrani Booking &amp; Slots</h1>
             <p className="service-hero__subtitle">
               <strong>Scuba diving in Murudeshwar</strong> at Netrani starts from{" "}
-              <strong>about ₹3,500 per person</strong> in a current public beginner-plan example. Inclusions vary: do not
+              <strong>about ₹3,500 per person</strong> with our beginner dive plans. Inclusions vary: do not
               assume the boat, food, equipment, dive, media or transfer is covered until it appears in your written quote.
-              Use this page to compare a current slot, operator and eligibility requirements. For a detailed price
+              Use this page to compare your preferred slot, inclusions and eligibility requirements. For a detailed price
               comparison, jump to{" "}
               <Link href="/blog/murudeshwar-scuba-diving-price-cost">Murudeshwar scuba packages</Link>.
             </p>
@@ -172,7 +172,7 @@ export default function ScubaDivingMurudeshwar() {
                 <div className="netrani-banner__text">
                   <h2>Netrani scuba diving price, slots, and 1-on-1 support</h2>
                   <p>
-                    A current public operator example supports the “from ₹3,500” starting point. Before paying, ask us to
+                    Our direct dive desk offers the “from ₹3,500” starting point. Before paying, ask us to
                     confirm your date, participant eligibility, instructor supervision, equipment, briefing, exact
                     inclusions and weather terms. A 1-on-1 instructor ratio is not universal and must appear in your
                     written confirmation if promised.
@@ -419,8 +419,8 @@ export default function ScubaDivingMurudeshwar() {
               ))}
             </div>
             <p className="pricing-section__note">
-              Only the roughly ₹3,500 beginner starting point was matched to a current public operator example. Other
-              retained bands are planning examples; confirm live rates, operator, eligibility and every inclusion.
+              The roughly ₹3,500 beginner starting point applies to our entry dive tier. Other
+              retained bands are planning examples; confirm live rates, dive options, eligibility and every inclusion.
             </p>
           </section>
         </div>
@@ -655,13 +655,13 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <h3 className="section__title netrani-h2">Who should not scuba dive (common restrictions)</h3>
               <p className="service-lede service-lede--flush">
-                Scuba is an adventure activity with medical and environmental risks. Complete the operator's recognised
+                Scuba is an adventure activity with medical and environmental risks. Complete our recognised
                 medical questionnaire honestly. Depending on your answers—including conditions, symptoms, pregnancy,
                 surgery or medication—you may need written clearance from a physician familiar with diving medicine. A
                 cold, congestion or ear problem can also make participation unsuitable.
               </p>
               <p className="service-lede service-lede--spaced">
-                This page is not medical advice, and booking support cannot declare you fit to dive. Be transparent with
+                This page is not medical advice, and our booking team cannot declare you fit to dive. Be transparent with
                 the dive professional and consult an appropriately qualified doctor when the questionnaire or your health
                 history requires it.
               </p>
@@ -680,7 +680,7 @@ export default function ScubaDivingMurudeshwar() {
               <h3 className="section__title netrani-h2">What if weather cancels the trip?</h3>
               <p className="service-lede service-lede--flush">
                 Weather and sea conditions are part of coastal activities. A cancellation can feel disappointing, but it is
-                also a sign that the operator is not taking unnecessary risks. If conditions are not safe, the right choice
+                also a sign that we do not take unnecessary risks. If conditions are not safe, the right choice
                 is to reschedule or switch to an alternative plan in Murudeshwar for that day.
               </p>
               <p className="service-lede service-lede--spaced">
@@ -722,7 +722,7 @@ export default function ScubaDivingMurudeshwar() {
                 Scuba at Netrani Island is not like a “walk-in ticket”. The boat has limited capacity, and the sea
                 conditions decide whether the trip runs at full strength. When you message us to book, confirm your date,
                 group size, instructor assignment and reporting time in writing. Anyone who does not swim confidently and
-                every child should be assessed against the operator's health, water-comfort, skills and age rules—not
+                every child should be assessed against our health, water-comfort, skills and age rules—not
                 automatically placed into a “suitable” plan.
               </p>
               <h3 className="section__title netrani-h2">Step 2: Reach the meeting point and complete briefing</h3>
@@ -1139,7 +1139,7 @@ export default function ScubaDivingMurudeshwar() {
             <h2 className="section__title">Scuba diving for non-swimmers in Murudeshwar: what it really means</h2>
             <p className="section__description">
               This is one of the most common concerns. The accurate short answer is: DSD may be possible for a person
-              who does not swim confidently, but only after the operator checks water comfort, health, required skills
+              who does not swim confidently, but only after we check water comfort, health, required skills
               and conditions. Instructor support does not remove participant requirements or risk.
             </p>
           </header>
@@ -1534,8 +1534,8 @@ export default function ScubaDivingMurudeshwar() {
           <div className="service-cta__card netrani-cta">
             <h2>Ready to dive?</h2>
             <p>
-              Check the latest scuba price, slot availability, and inclusions before you travel. Ask who will operate
-              the dive and receive payment. Pay at the dive centre on the day{" "}
+              Check our latest scuba price, slot availability, and inclusions before you travel. Confirm your dive schedule
+              and payment details with us. Pay at our dive centre on the day{" "}
               <strong>only when that is stated in your written confirmation</strong>.
             </p>
             <div className="service-cta__actions">
