@@ -581,7 +581,7 @@ export default function Home() {
               <div className="h-72 overflow-hidden relative flex-shrink-0">
                 <Image
                   alt="Certified scuba diver swimming near the coral reef of Netrani Island, Murudeshwar"
-                  src="/images/netrani-diver.webp"
+                  src="/images/optimized/netrani-diver.webp"
                   fill
                   sizes="(max-width: 1024px) 100vw, 512px"
                   className="object-cover group-hover:scale-105 transition-transform duration-700"

@@ -423,7 +423,7 @@ export default function NetraniScubaDiving() {
       <section className="relative min-h-[70vh] md:h-[70vh] w-full bg-[#00111F] pt-[calc(141px+env(safe-area-inset-top))] md:pt-24 flex flex-col justify-end">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/netrani-diver.webp"
+            src="/images/optimized/netrani-diver.webp"
             alt="Scuba diver exploring vibrant coral reef ecosystem at Netrani Island off Murudeshwar coast"
             fill
             priority

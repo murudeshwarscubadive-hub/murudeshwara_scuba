@@ -250,7 +250,7 @@
   ],
   "diveDayPreviews": [
     {
-      "img": "/images/blog/scuba-instructor-hand-signal.jpg",
+      "img": "/images/optimized/blog/scuba-instructor-hand-signal.webp",
       "alt": "Netrani scuba briefing on the dive boat before departure from Murudeshwar",
       "title": "Briefing first",
       "desc": "Boat-side briefing, hand signals, and gear checks before the dive."
@@ -262,7 +262,7 @@
       "desc": "Close instructor support after participant eligibility and skills checks."
     },
     {
-      "img": "/images/netrani-scuba-cover.webp",
+      "img": "/images/optimized/netrani-scuba-cover.webp",
       "alt": "Scuba gear and package planning on a Murudeshwar dive boat",
       "title": "Gear clarity",
       "desc": "Clean equipment layout and a simple checklist for the dive day."
@@ -455,7 +455,7 @@
   "guides": [
     {
       "href": "/blog/best-scuba-diving-netrani-island",
-      "img": "/images/blog/hero-scuba-diver-netrani-reef.webp",
+      "img": "/images/optimized/blog/hero-scuba-diver-netrani-reef.webp",
       "alt": "Scuba diving in Murudeshwar guide",
       "icon": "ri-compass-3-line",
       "title": "Netrani Dive Site Guide",
@@ -463,7 +463,7 @@
     },
     {
       "href": "/blog/scuba-diving-murudeshwar-non-swimmers",
-      "img": "/images/blog/netrani-coral-reef-fish.jpg",
+      "img": "/images/optimized/blog/netrani-coral-reef-fish.webp",
       "alt": "Scuba diving for non-swimmers guide",
       "icon": "ri-lifebuoy-line",
       "title": "Scuba Diving for Non-Swimmers",
@@ -471,7 +471,7 @@
     },
     {
       "href": "/blog/murudeshwar-scuba-diving-price-cost",
-      "img": "/images/netrani-scuba-cover.webp",
+      "img": "/images/optimized/netrani-scuba-cover.webp",
       "alt": "Murudeshwar scuba diving packages",
       "icon": "ri-price-tag-3-line",
       "title": "Netrani Scuba Package Comparison",
@@ -495,7 +495,7 @@
     },
     {
       "href": "/blog/best-time-scuba-diving-murudeshwar",
-      "img": "/images/blog/netrani-coral-reef-fish.jpg",
+      "img": "/images/optimized/blog/netrani-coral-reef-fish.webp",
       "alt": "Best time to visit Murudeshwar weather guide",
       "icon": "ri-sun-line",
       "title": "Best Time to Visit Murudeshwar",
@@ -511,7 +511,7 @@
     },
     {
       "href": "/blog/netrani-island-scuba-diving-booking-how-to-book",
-      "img": "/images/group-divers.webp",
+      "img": "/images/optimized/group-divers.webp",
       "alt": "Murudeshwar scuba diving booking guide",
       "icon": "ri-bookmark-3-line",
       "title": "Scuba Diving Booking Guide",

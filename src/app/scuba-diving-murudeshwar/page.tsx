@@ -1,8 +1,17 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { Montserrat_Alternates } from "next/font/google";
 import FAQAccordion from "./FAQAccordion";
 import "./scuba.css";
 import pageData from "./scuba-diving-data.json";
+
+const montserratAlternates = Montserrat_Alternates({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-montserrat-alternates",
+});
 
 export const metadata: Metadata = {
   title: "Netrani Scuba Diving Price ₹3,500 | Murudeshwar Booking",
@@ -82,7 +91,7 @@ export default function ScubaDivingMurudeshwar() {
   ];
 
   return (
-    <main className="service-page netrani-theme">
+    <main className={`service-page netrani-theme ${montserratAlternates.variable}`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -270,6 +279,7 @@ export default function ScubaDivingMurudeshwar() {
                 <img
                   alt={preview.alt}
                   loading="lazy"
+                  decoding="async"
                   width={1200}
                   height={675}
                   className="netrani-thumbnail-card__img"
@@ -315,11 +325,11 @@ export default function ScubaDivingMurudeshwar() {
                   </div>
                 </div>
                 <figure className="netrani-split__media netrani-split__figure">
-                  <img
+                  <Image
                     alt="Scuba gear and package clarity for Netrani Island booking"
-                    loading="lazy"
-                    width={1200}
-                    height={675}
+                    width={1024}
+                    height={1024}
+                    sizes="(max-width: 900px) 100vw, 50vw"
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
                     src="/images/deep-dive.webp"
@@ -346,11 +356,11 @@ export default function ScubaDivingMurudeshwar() {
               <div className="netrani-testimonial-grid" aria-label="Illustrative scuba booking conversation scenarios">
                 {pageData.bookingScenarios.map((scenario, idx) => (
                   <figure key={idx} className="netrani-testimonial-shot">
-                    <img
+                    <Image
                       alt={scenario.alt}
-                      loading="lazy"
-                      width={1080}
-                      height={1620}
+                      width={768}
+                      height={878}
+                      sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
                       className="netrani-testimonial-shot__img"
                       style={{ color: "transparent" }}
                       src={scenario.img}
@@ -438,14 +448,16 @@ export default function ScubaDivingMurudeshwar() {
                   </div>
                 </div>
                 <div className="netrani-split__media" aria-label="Netrani Island scuba diving photo">
-                  <img
+                  <Image
                     alt="Netrani Island scuba diving from Murudeshwar (beginner-friendly guided dive)"
-                    width={1200}
-                    height={675}
+                    width={900}
+                    height={900}
+                    priority
                     fetchPriority="high"
+                    sizes="(max-width: 900px) 100vw, 50vw"
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
-                    src="/images/netrani-diver.webp"
+                    src="/images/optimized/netrani-diver.webp"
                   />
                 </div>
               </div>
@@ -1149,11 +1161,11 @@ export default function ScubaDivingMurudeshwar() {
                   </p>
                 </div>
                 <figure className="netrani-split__media netrani-split__figure">
-                  <img
+                  <Image
                     alt="Beginner diver with close instructor support at Netrani Island"
-                    loading="lazy"
                     width={1200}
-                    height={675}
+                    height={800}
+                    sizes="(max-width: 900px) 100vw, 50vw"
                     className="netrani-split__img"
                     style={{ color: "transparent" }}
                     src="/images/blog/snorkelling-fish-netrani.webp"
@@ -1489,6 +1501,7 @@ export default function ScubaDivingMurudeshwar() {
                   <img
                     alt={guide.alt}
                     loading="lazy"
+                    decoding="async"
                     width={1200}
                     height={675}
                     className="netrani-link-card__img"
