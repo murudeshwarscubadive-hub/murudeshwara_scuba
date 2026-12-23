@@ -1,46 +1,55 @@
-# Price Review Needed & `₹1,500` Companion Pass Report
+# Price & Age Statements Review (`/scuba-diving-murudeshwar`)
 
-**Repository:** `murudeshwara_scuba` (`https://www.murudeshwarscubadive.in`)  
-**Branch:** `prep-merge`
-
----
-
-## 1. Remaining `"1,999"` / `"1999"` Class (d) Sentences (Requires Owner Review)
-
-After cleaning up Class (a), (b), (c), and clear own-price Class (d) lines, **10 `"1,999"` occurrences** (across 5 blog posts in `src/data/posts.ts`) remain untouched because they appear inside general market overviews, indicative destination tables, or hypothetical budget examples:
-
-| # | File | Line | Post Slug | Exact Sentence / Line | Reason Left Untouched |
-| ---: | :--- | ---: | :--- | :--- | :--- |
-| 1 | `src/data/posts.ts` | 440 | `scuba-dive-cost-in-murudeshwar` | `The scuba dive cost in Murudeshwar starts from **₹1,999** for the introductory Netrani Island Try Dive, while comprehensive **Netrani Island deep diving packages are ₹3,500 (Full Dive) and ₹4,500 (VIP Extended Dive) per person**. Non-diving companions can join the boat for **₹1,500**. These are indicative rates, and your final cost depends on the operator, dive duration, inclusions, and booking date.` | Market overview paragraph (`"indicative rates, and your final cost depends on the operator"`) |
-| 2 | `src/data/posts.ts` | 440 | `scuba-dive-cost-in-murudeshwar` | `\| **Intro Scuba Try Dive** \| ₹1,999 \| 10–15 min guided trial dive at Netrani (5–8m depth) \|` | General category table (`"Indicative Advertised Cost"`, alongside external PADI Open Water & Fun Dive estimates) |
-| 3 | `src/data/posts.ts` | 531 | `scuba-dive-murdeshwar-price` | `Scuba diving packages around Murudeshwar are advertised across different tiers. The introductory Netrani Island Try Dive starts at **₹1,999**, while full offshore **Netrani Island scuba diving experiences are ₹3,500 (Full Dive) and ₹4,500 (VIP Extended Dive) per person**, with companion boat passes at **₹1,500**. The final amount depends on the dive duration, instructor supervision, and package inclusions.` | General Murudeshwar market overview (`"advertised across different tiers"`) |
-| 4 | `src/data/posts.ts` | 531 | `scuba-dive-murdeshwar-price` | `\| Intro Scuba Try Dive \| ₹1,999 \| 10–15 min guided trial dive at Netrani (5–8m) \|` | General Murudeshwar market overview table (`"Indicative advertised price"`) |
-| 5 | `src/data/posts.ts` | 621 | `scuba-diving-in-murudeshwar-price-per-person` | `The price of scuba diving in Murudeshwar starts at **₹1,999** for the Intro Scuba Try Dive, **₹3,500** for the Full Netrani Deep Reef Dive, and **₹4,500** for the VIP Extended Deep Dive, with a **₹1,500** companion boat pass. The final cost depends on the dive duration, instructor supervision, boat transit, and included media.` | General Murudeshwar market overview |
-| 6 | `src/data/posts.ts` | 621 | `scuba-diving-in-murudeshwar-price-per-person` | `\| Intro Scuba Try Dive \| ₹1,999 \| 10–15 min guided trial dive at Netrani (5–8m) \|` | General comparison table (`"Standard rates at authorized Murudeshwar dive centres"`) |
-| 7 | `src/data/posts.ts` | 806 | `murudeshwar-scuba-diving-price-cost` | `*Package Choice Comparison:* If you choose the Intro Scuba Try Dive (₹1,999) instead of the Full Netrani Dive (₹3,500), your total estimated solo weekend budget is approximately **~₹5,500 to ~₹8,100**. For divers wanting maximum underwater exploration time, choosing the VIP Extended Dive (₹4,500) increases the total trip budget by ₹1,000 to approximately **~₹8,000 to ~₹10,600**.` | Weekend trip budget calculation example (changing ₹1,999 alters the `~₹5,500–₹8,100` arithmetic example) |
-| 8 | `src/data/posts.ts` | 1175 | `scuba-diving-price-india` | `\| **Netrani Island, Karnataka (from Murudeshwar)** \| ₹1,999 (Intro) / ₹3,500 (Full) / ₹4,500 (VIP) \| Yes, about 60–75 min \| Oct – May \|` | Pan-India destination comparison table (`"approximate ranges... gathered from typical operator prices"`) |
-| 9 | `src/data/posts.ts` | 1175 | `scuba-diving-price-india` | `\| Intro Scuba Try Dive \| 10–15 min \| 5–8 metres \| ₹1,999 \|` | Package comparison table row inside `scuba-diving-price-india` |
-| 10 | `src/data/posts.ts` | 1777 | `murudeshwar-scuba-diving-operator` | `* Direct operators include the boat ride, gear rental, instructor fee, and high-definition underwater photos/videos in one transparent price (Intro Dive ₹1,999 / Full Netrani Dive ₹3,500).` | Industry comparison example (`"Direct operators include..."`) |
-
-*(Zero occurrences of `1999` without a comma remain anywhere in `src/` or `public/llms*.txt`.)*
+> Inventory of every price, offer, and age statement across `src/app/scuba-diving-murudeshwar/page.tsx` and `src/app/scuba-diving-murudeshwar/scuba-diving-data.json` (visible text, data JSON, and structured data), plus items requiring owner confirmation.
 
 ---
 
-## 2. `₹1,500` Companion Boat Pass Coverage Report (Unmodified)
+## 1. Statements in `src/app/scuba-diving-murudeshwar/page.tsx`
 
-All existing `₹1,500` references were preserved without adding or removing any Companion Boat Pass price (`78` total `1,500`/`1500` string hits across `src/` and `public/llms*.txt`, of which `72` refer to the `₹1,500` Non-Diver / Snorkeler Boat Pass and `6` refer to train/hotel/bus/temple-age figures).
+| File | Line | Exact Text | Context | Round 1 Action |
+|---|---:|---|---|---|
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 8 | `title: "Netrani Scuba Diving Price ₹3,500 \| Murudeshwar Booking"` | Page `<title>` metadata | Matches verified ₹3,500; kept (`55` chars) |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 10 | `"Check Netrani scuba diving from Murudeshwar from ₹3,500. Compare inclusions..."` | Meta `description` | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 29, 31 | `title: "Netrani Scuba Diving Price ₹3,500 \| Murudeshwar Scuba Dive"`, `"Check Netrani scuba diving from Murudeshwar from ₹3,500..."` | OpenGraph metadata | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 47, 49 | `title: "Netrani Scuba Diving Price ₹3,500 \| Murudeshwar Scuba Dive"`, `"Netrani scuba from ₹3,500..."` | Twitter metadata | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 104 | `Scuba Diving in Murudeshwar from ₹3,500: Netrani Booking & Slots` | `<h1>` hero title | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 107 | `<strong>about ₹3,500 per person</strong> in a current public beginner-plan example.` | Hero subtitle | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 131 | `<strong>₹3,500+</strong> <span>beginner scuba slots</span>` | Hero trust strip | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 166 | `A current public operator example supports the “from ₹3,500” starting point.` | Section intro | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 412 | `Only the roughly ₹3,500 beginner starting point was matched to a current public operator example.` | Pricing cards disclaimer | Matches verified ₹3,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 484 | `<strong>₹3,500 to ₹4,500 per person</strong>, depending on inclusions.` | Overview section | Matches verified ₹3,500–₹4,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 768 | `Quick answer: most people pay <strong>₹3,500 to ₹4,500 per person</strong> for beginner scuba diving in Murudeshwar.` | `#prices` quick answer | Matches verified ₹3,500–₹4,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 787 | `<td>₹3,500 to ₹4,500</td>` | `#prices` comparison table (`DSD (Beginner)`) | Matches verified ₹3,500–₹4,500; kept |
+| `src/app/scuba-diving-murudeshwar/page.tsx` | 959 | `<div className="service-price-card__amount">₹3,500</div>` | `#package` DSD feature card | Matches verified ₹3,500; kept |
 
-### Places Where the `₹1,500` Companion Boat Pass Appears Today
-- `src/app/page.tsx`: Lines `71` (FAQ #1) and `161` (FAQ #16).
-- `src/app/blog/[slug]/page.tsx`: Line `900` (blog sidebar package summary card).
-- `src/app/scuba-diving-murudeshwar/scuba-diving-data.json`: Line `200` (`"price": "1500"` in JSON-LD `Offer`) and line `449` (`"₹1,500 - ₹2,000"` snorkeling comparison range).
-- `public/llms.txt` (`L46`) and `public/llms-full.txt` (`L76`).
-- `src/data/posts.ts`: Mentioned across 14 blog guides (`netrani-scuba-dive-guide`, `scuba-dive-murdeshwar-affordable-prices`, `scuba-dive-cost-in-murudeshwar`, `scuba-dive-murdeshwar-price`, `scuba-diving-in-murudeshwar-price-per-person`, `murudeshwar-scuba-diving-price-cost`, `scuba-diving-price-india`, `murudeshwar-scuba-diving-with-family`, `scuba-diving-with-glasses-periods-seasickness`, `scuba-diving-vs-snorkelling-netrani-island`, `murudeshwar-scuba-diving-packages`, `scuba-diving-in-murudeshwar`, `murudeshwar-scuba-diving-first-timer-guide`, `murudeshwar-boating-price`).
+---
 
-### Places Where `₹1,500` Companion Boat Pass Is Missing Today
-- `src/app/page.tsx` Hero mobile cards, desktop bottom bar, main `#packages` section cards (`L468–633`), and `LocalBusiness.hasOfferCatalog` schema (`priceRange: "₹3500 - ₹4500"`, `L208–260`).
-- `src/components/BookingTicketCard.tsx`: Package selector only offers `₹3,500` and `₹4,500`.
-- `src/app/netrani-scuba-diving/page.tsx`: Only presents `₹3,500` and `₹4,500` dive packages (no `₹1,500` pass card or schema `Offer`).
-- `src/app/contact/page.tsx`: Quick booking buttons (`L305–323`) list `Full Dive ₹3,500`, `Intro Dive`, and `Group Booking` with no `₹1,500` option.
-- `src/app/bulk-scuba-booking/page.tsx`: Mentions non-diving companions but displays no `₹1,500` rate.
-- `src/app/scuba-diving-murudeshwar/page.tsx`: Visible JSX body does not list the `₹1,500` Companion Boat Pass.
+## 2. Statements in `src/app/scuba-diving-murudeshwar/scuba-diving-data.json`
+
+### A. FAQs (`faqItems`)
+| File | Line | Exact Text (Before Edit) | Context | Round 1 Action |
+|---|---:|---|---|---|
+| `scuba-diving-data.json` | 5 | `"A current public Murudeshwar operator example starts a beginner plan at ₹3,499 and lists another plan at ₹4,499. Use ₹3,500-₹4,500 as a comparison range..."` | FAQ #1 (`What is the Netrani Island scuba diving price...`) | Updated `₹3,499` -> `₹3,500` and `₹4,499` -> `₹4,500` |
+| `scuba-diving-data.json` | 17 | `"For most beginners, the scuba diving price per person in Murudeshwar (Netrani Island DSD) starts from ₹3,500."` | FAQ #4 (`scuba diving price per person`) | Matches verified ₹3,500; kept |
+| `scuba-diving-data.json` | 45 | `"PADI lists 10 as the minimum age for Discover Scuba Diving. We may apply stricter safety checks..."` | FAQ #11 (`Is there an age limit...`) | Added confirmed upper limit: `age range of 10 to 60 years` |
+
+### B. Structured Data (`service.offers` and `product.offers`)
+| File | Line | Exact Text / Values | Context | Round 1 Action & Owner Review Status |
+|---|---:|---|---|---|
+| `scuba-diving-data.json` | 123–130 | `"name": "Netrani Boat Ride Only"`, `"price": "1200"`, `"priceCurrency": "INR"` | `Service` Offer #1 (paired with `Boat Ride Only` card `₹1,200 - ₹1,500`) | Kept matching visible `Boat Ride Only` activity card (`₹1,200 - ₹1,500`). **Needs owner confirmation** on whether to replace with official `₹1,500` Companion Boat Pass or remove. |
+| `scuba-diving-data.json` | 133–140 | `"name": "Netrani Snorkeling"`, `"price": "1500"`, `"priceCurrency": "INR"` | `Service` Offer #2 (paired with `Snorkeling` card `₹1,500 - ₹2,000`) | Kept matching visible `Snorkeling` activity card (`₹1,500 - ₹2,000`). **Needs owner confirmation**. |
+| `scuba-diving-data.json` | 143–151 | `"name": "Discover Scuba Diving (Beginner / Non-swimmer friendly)"`, `"price": "3500"`, `"priceCurrency": "INR"` | `Service` Offer #3 (paired with verified ₹3,500–₹4,500 package) | Verified ₹3,500; kept |
+| `scuba-diving-data.json` | 153–160 | `"name": "Fun Dive / PADI Track"`, `"price": "4000"`, `"priceCurrency": "INR"` | `Service` Offer #4 (paired with `Fun Dive / PADI Track` card `₹4,000 - ₹25,000+`) | Kept matching visible `Fun Dive / PADI Track` card (`₹4,000 - ₹25,000+`). **Needs owner confirmation**. |
+| `scuba-diving-data.json` | 175–204 | `"@type": "AggregateOffer"`, `"lowPrice": "3500"`, `"highPrice": "4500"`, `"offerCount": "4"`, nested `offers`: `"3500"` (`Discover Scuba Diving`) and `"4000"` (`Fun Dive / PADI Track`) | `Product` JSON-LD | Fixed `"offerCount": "4"` -> `"offerCount": "2"` to match the 2 nested offers (`3500`, `4000`), both matching visible cards. **Needs owner confirmation** on whether `Fun Dive / PADI Track` (`4000`) should stay or become VIP Extended Dive (`4500`). |
+
+### C. Visible Data Cards, Checklists & Sources
+| File | Line | Exact Text (Before Edit) | Context | Round 1 Action & Owner Review Status |
+|---|---:|---|---|---|
+| `scuba-diving-data.json` | 209 | `"₹3,500-₹4,500 beginner scuba range, boat ride and exact media inclusion"` | `bookingProofChecklist[0].confirm` | Verified range; kept |
+| `scuba-diving-data.json` | 318–329 | `"title": "Boat Ride Only"`, `"price": "₹1,200 - ₹1,500"`, `"priceNote": "No dive session"`, `"desc": "A planning option for companions considering an offshore boat outing around Netrani without scuba..."` | `pricingPlans[0]` card (framed as a non-scuba planning comparison option) | Left visible as market/activity option; **Needs owner confirmation** on whether to rename/fix to the confirmed `₹1,500` Companion Boat Pass or remove `₹1,200` lower bound. |
+| `scuba-diving-data.json` | 332–343 | `"title": "Snorkeling"`, `"price": "₹1,500 - ₹2,000"`, `"priceNote": "Lower-commitment water option"`, `"desc": "A planning option for eligible non-divers..."` | `pricingPlans[1]` card (other activity comparison) | Left visible as other-activity planning option; **Needs owner confirmation** on whether `₹1,500 - ₹2,000` is an active standalone offer or should be removed. |
+| `scuba-diving-data.json` | 346–359 | `"title": "Discover Scuba"`, `"price": "₹3,500 - ₹4,500"`, `"priceNote": "Most booked first-timer package"` | `pricingPlans[2]` card (our core beginner dive range) | Confirmed ₹3,500–₹4,500; updated `ctaLink` WhatsApp to `917406329777` |
+| `scuba-diving-data.json` | 362–373 | `"title": "Fun Dive / PADI Track"`, `"price": "₹4,000 - ₹25,000+"`, `"priceNote": "Certified dives to full courses"` | `pricingPlans[3]` card (certified fun dives / multi-day course range) | Left visible as other-activity/course planning option; **Needs owner confirmation** on exact certified fun-dive and PADI course tariffs before promoting as own rates. |
+| `scuba-diving-data.json` | 379 | `"label": "Starting price"`, `"value": "₹3,500 per person"` | `quickFacts[0]` | Confirmed ₹3,500; kept |
+| `scuba-diving-data.json` | 442 | `"supports the minimum age of 10, water-comfort requirement and medical questionnaire."` | `sourcesChecked[0].text` (PADI DSD FAQ reference) | Added confirmed trip age range `10 to 60` (`supports the minimum age of 10, with our trips accommodating ages 10 to 60...`) |
+| `scuba-diving-data.json` | 573 | `"PADI's DSD minimum age is 10. The operator may be stricter, and guardian consent, medical screening, skills and suitable conditions still apply."` | `safetyChecklist[2].desc` (`Kids:`) | Added confirmed trip age range `10 to 60` (`...and our trips follow an age range of 10 to 60 years...`) |

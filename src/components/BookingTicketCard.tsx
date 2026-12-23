@@ -633,7 +633,7 @@ Please let me know if slots are available for our group!`;
                 clipRule="evenodd"
               />
             </svg>
-            <span>Complimentary 4K Media</span>
+            <span>Complimentary HD Media</span>
           </div>
           <div className="flex items-center gap-1.5">
             <svg

@@ -147,7 +147,7 @@ export default function Team() {
               className="glass-panel border border-white/10 rounded-3xl overflow-hidden flex flex-col hover:border-[#00D4FF]/30 hover:shadow-[0_20px_45px_rgba(0,212,255,0.08)] hover:-translate-y-1.5 transition-all duration-500 shadow-2xl"
             >
               <div className="h-64 relative overflow-hidden">
-                <Image src={m.image} alt={`${m.name} - ${m.role} at Murudeshwar Scuba Dive`} fill className="object-cover transition-transform duration-700 hover:scale-105" />
+                <Image src={m.image} alt={`${m.name} - ${m.role} at Murudeshwar Scuba Dive`} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#00111F] via-transparent to-transparent"></div>
               </div>
               <div className="p-6 md:p-8 flex-grow flex flex-col justify-between bg-[#00111F]/90">

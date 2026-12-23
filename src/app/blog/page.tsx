@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { getAllPosts } from "@/data/posts";
+import { getAllPosts, toSchemaIsoDate } from "@/data/posts";
 import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
-  title: "Murudeshwar Scuba Guides (2026): Price, Timings, Age Limit & Booking",
+  title: "Murudeshwar Scuba Guides (2026): Price, Timings & Booking",
   description:
-    "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
+    "Browse 2026 guides on Murudeshwar scuba diving price, boat timings, age limit, travel routes, and Netrani Island safety.",
   keywords: [
     "murudeshwar scuba guide",
     "murudeshwara scuba diving blog",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     canonical: "https://www.murudeshwarscubadive.in/blog",
   },
   openGraph: {
-    title: "Murudeshwar Scuba Guides (2026): Price, Timings, Age Limit & Booking",
+    title: "Murudeshwar Scuba Guides (2026): Price, Timings & Booking",
     description:
-      "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
+      "Browse 2026 guides on Murudeshwar scuba diving price, boat timings, age limit, travel routes, and Netrani Island safety.",
     url: "https://www.murudeshwarscubadive.in/blog",
     siteName: "Murudeshwar Scuba Dive",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Murudeshwar Scuba Guides (2026)",
     description:
-      "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
+      "Browse 2026 guides on Murudeshwar scuba diving price, boat timings, age limit, travel routes, and Netrani Island safety.",
     images: ["/images/netrani-scuba-cover.webp"],
   },
 };
@@ -83,7 +83,8 @@ export default function BlogListing() {
         "headline": post.title,
         "description": post.description,
         "url": `https://www.murudeshwarscubadive.in/blog/${post.slug}`,
-        "datePublished": post.isoDate || post.date,
+        "datePublished": toSchemaIsoDate(post.isoDate || post.date),
+        "dateModified": toSchemaIsoDate(post.dateModified || post.isoDate || post.date),
         "image": `https://www.murudeshwarscubadive.in${post.coverImage || '/images/netrani-diver.png'}`
       }))
     },

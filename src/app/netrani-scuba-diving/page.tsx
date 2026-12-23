@@ -4,7 +4,7 @@ import Link from "next/link";
 import { BUSINESS_REF } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
-  title: "Netrani Island Scuba Diving Guide: Season, Depth, Marine Life",
+  title: "Netrani Island Scuba Diving: Season, Depth & Reef Guide",
   description:
     "Everything about diving at Netrani Island: best months, visibility, what you'll see, and how to get there from Murudeshwar.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     canonical: "https://www.murudeshwarscubadive.in/netrani-scuba-diving",
   },
   openGraph: {
-    title: "Netrani Island Scuba Diving Guide: Season, Depth, Marine Life",
+    title: "Netrani Island Scuba Diving: Season, Depth & Reef Guide",
     description:
       "Everything about diving at Netrani Island: best months, visibility, what you'll see, and how to get there from Murudeshwar.",
     url: "https://www.murudeshwarscubadive.in/netrani-scuba-diving",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netrani Island Scuba Diving Guide: Season, Depth, Marine Life",
+    title: "Netrani Island Scuba Diving: Season, Depth & Reef Guide",
     description:
       "Everything about diving at Netrani Island: best months, visibility, what you'll see, and how to get there from Murudeshwar.",
     images: ["/images/netrani-diver.png"],
@@ -319,6 +319,24 @@ export default function NetraniScubaDiving() {
       href: "/how-to-reach-murudeshwar",
       label: "Transit Map",
     },
+    {
+      title: "2026 Murudeshwar Scuba Packages",
+      desc: "Compare Full Netrani Deep Dive (₹3,500), VIP Extended Dive (₹4,500), and Companion Boat Pass (₹1,500).",
+      href: "/blog/murudeshwar-scuba-diving-packages",
+      label: "Package Tiers",
+    },
+    {
+      title: "Scuba Diving in Karnataka",
+      desc: "Compare Netrani Island off Murudeshwar with other coastal destinations across Karnataka.",
+      href: "/blog/scuba-diving-karnataka",
+      label: "Karnataka Guide",
+    },
+    {
+      title: "Scuba Spirit & Coastal Heritage",
+      desc: "Explore the balance between Murudeshwar's coastal temple heritage and Netrani Island's underwater calm.",
+      href: "/blog/scuba-spirit-murudeshwar",
+      label: "Experience Guide",
+    },
   ];
 
   const jsonLd = [
@@ -530,7 +548,7 @@ export default function NetraniScubaDiving() {
                   {item.icon}
                 </div>
                 <div>
-                  <h4 className="font-bold text-white text-lg font-display mb-1">{item.title}</h4>
+                  <h3 className="font-bold text-white text-lg font-display mb-1">{item.title}</h3>
                   <p className="text-gray-400 text-sm leading-relaxed font-medium">{item.desc}</p>
                 </div>
               </div>

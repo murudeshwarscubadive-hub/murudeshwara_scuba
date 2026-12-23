@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms and Conditions: Booking & Cancellations",
   description:
-    "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines.",
+    "Review Murudeshwar Scuba Dive booking policies, advance deposit rules, cancellation terms, refunds, and weather-related rescheduling guidelines.",
   keywords: [
     "murudeshwar scuba booking terms",
     "scuba diving cancellation policy murudeshwara",
@@ -15,17 +15,26 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Terms and Conditions: Booking & Cancellations",
     description:
-      "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines.",
+      "Review Murudeshwar Scuba Dive booking policies, advance deposit rules, cancellation terms, refunds, and weather-related rescheduling guidelines.",
     url: "https://www.murudeshwarscubadive.in/terms",
     siteName: "Murudeshwar Scuba Dive",
+    images: [
+      {
+        url: "/images/optimized/hero.webp",
+        width: 1200,
+        height: 630,
+        alt: "Murudeshwar Scuba Dive Netrani Island",
+      },
+    ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Terms & Conditions - Murudeshwar Scuba Dive",
     description:
-      "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines.",
+      "Review Murudeshwar Scuba Dive booking policies, advance deposit rules, cancellation terms, refunds, and weather-related rescheduling guidelines.",
+    images: ["/images/optimized/hero.webp"],
   },
 };
 

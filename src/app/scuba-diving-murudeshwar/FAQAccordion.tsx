@@ -92,7 +92,7 @@ export default function FAQAccordion({ items }: { items: FAQItem[] }) {
       <div className="mt-10 text-center">
         <p className="text-slate-400 mb-4">Still have questions? We are here to help.</p>
         <a
-          href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+          href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-[#00D4FF] font-bold hover:underline hover:text-white transition-colors"

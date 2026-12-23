@@ -112,7 +112,7 @@ export default function ScubaDivingMurudeshwar() {
             </p>
             <div className="service-hero__actions">
               <a
-                href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-3d btn-3d--red"
@@ -170,7 +170,7 @@ export default function ScubaDivingMurudeshwar() {
                   </p>
                 </div>
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red btn-3d--sm"
@@ -238,7 +238,7 @@ export default function ScubaDivingMurudeshwar() {
               </div>
               <div className="service-hero__actions">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red"
@@ -813,7 +813,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <div className="service-stack text-center">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red service-btn-center"
@@ -975,7 +975,7 @@ export default function ScubaDivingMurudeshwar() {
                 <p className="service-note mt-2">
                   Prefer WhatsApp?{" "}
                   <a
-                    href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                    href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="external-link"
@@ -1079,7 +1079,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <div className="service-stack text-center mt-6">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red service-btn-center"
@@ -1527,7 +1527,7 @@ export default function ScubaDivingMurudeshwar() {
             </p>
             <div className="service-cta__actions">
               <a
-                href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                href="https://wa.me/917406329777?text=Hi%2C%20I%20want%20to%20book%20scuba%20diving%20in%20Murudeshwar.%20Please%20share%20details."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-3d btn-3d--red btn-3d--lg"
