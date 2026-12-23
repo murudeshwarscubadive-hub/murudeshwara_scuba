@@ -7,7 +7,7 @@ import { BUSINESS_REF } from "@/lib/business-schema";
 export const metadata: Metadata = {
   title: "Meet the Team: PADI Certified Instructors & Guides",
   description:
-    "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Murudeshwar Scuba Dive.",
+    "Meet the experienced PADI certified scuba instructors, licensed divemasters, and boat captains guiding dives at Murudeshwar Scuba Dive.",
   keywords: [
     "padi instructors murudeshwar",
     "scuba diving team murudeshwara",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Meet the Team: PADI Certified Instructors & Guides",
     description:
-      "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Murudeshwar Scuba Dive.",
+      "Meet the experienced PADI certified scuba instructors, licensed divemasters, and boat captains guiding dives at Murudeshwar Scuba Dive.",
     url: "https://www.murudeshwarscubadive.in/team",
     siteName: "Murudeshwar Scuba Dive",
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PADI Certified Instructors & Guides Murudeshwar",
     description:
-      "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Murudeshwar Scuba Dive.",
+      "Meet the experienced PADI certified scuba instructors, licensed divemasters, and boat captains guiding dives at Murudeshwar Scuba Dive.",
     images: ["/images/gallery/gallery-1.webp"],
   },
 };
@@ -73,7 +73,7 @@ export default function Team() {
       "@id": "https://www.murudeshwarscubadive.in/team/#aboutpage",
       "url": "https://www.murudeshwarscubadive.in/team",
       "name": "Meet the Team: PADI Certified Instructors & Guides",
-      "description": "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Murudeshwar Scuba Dive.",
+      "description": "Meet the experienced PADI certified scuba instructors, licensed divemasters, and boat captains guiding dives at Murudeshwar Scuba Dive.",
       "about": BUSINESS_REF,
       "mainEntity": {
         "@type": "ItemList",

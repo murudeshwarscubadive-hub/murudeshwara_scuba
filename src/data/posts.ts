@@ -756,7 +756,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "murudeshwar-scuba-diving-price-cost",
     "title": "Murudeshwar Scuba Diving Price (2026): Packages, Cost Per Person & Trip Budget Guide",
-    "metaTitle": "Murudeshwar Scuba Price 2026: ₹3,500 & ₹4,500 Plans",
+    "metaTitle": "Murudeshwar Scuba Diving Price 2026: ₹3,500 & ₹4,500",
     "subtitle": "Official 2026 Murudeshwar scuba diving prices: ₹3,500 Full Netrani Dive & ₹4,500 Extended Dive. Inclusions, trip budget, hotels & booking tips.",
     "description": "Murudeshwar scuba diving prices for 2026: Full Netrani Dive ₹3,500 (30–40 min) and Extended Dive ₹4,500, with full inclusions and trip budget.",
     "category": "Price & Packages",
@@ -893,7 +893,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "netrani-island-guide",
     "title": "Netrani Island Guide: Distance from Murudeshwar, Boat Ride & How to Visit",
-    "metaTitle": "Netrani Island Guide: Distance, Boat Ride & How to Visit",
+    "metaTitle": "Netrani Island Guide: Murudeshwar Distance & Boat Ride",
     "subtitle": "Netrani Island is about 19 km from Murudeshwar, a 60–75 min boat ride. How to visit, what you can and can't do, best season, and scuba or snorkelling options.",
     "description": "Netrani Island is about 19 km from Murudeshwar, a 60–75 min boat ride. How to visit, what you can and can't do, best season, and scuba or snorkelling options.",
     "category": "Island Guide",
@@ -1093,7 +1093,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "netrani-island-scuba-diving-booking-how-to-book",
     "title": "How to Book Netrani Island Scuba Diving: ₹500 Advance, Steps & Refund Rules",
-    "metaTitle": "Book Netrani Scuba Diving: ₹500 Advance & Refund Rules",
+    "metaTitle": "Book Netrani Island Scuba Diving: ₹500 Advance & Refunds",
     "subtitle": "How to book Netrani Island scuba diving in 4 steps: call or WhatsApp, pay ₹500 advance, get confirmation, report at 8 AM. Cost, refund and weather rules.",
     "description": "How to book Netrani Island scuba diving in 4 steps: call or WhatsApp, pay ₹500 advance, get confirmation, report at 8 AM. Cost, refund and weather rules.",
     "category": "Booking & Tips",
@@ -1677,7 +1677,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "beginner-scuba-diving-guide",
     "title": "Beginner Scuba Diving in Murudeshwar: First-Time Guide 2026",
-    "description": "First time diving? Learn what to wear, what to pack, safety guidelines, and tips for your first underwater trip.",
+    "description": "First time diving at Murudeshwar and Netrani Island? Learn what to wear and pack, key scuba safety tips, hand signals, and seasickness advice.",
     "category": "Guides",
     "tags": [
       "Guides",
@@ -1694,7 +1694,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "best-time-scuba-diving-murudeshwar",
     "title": "Best Time for Murudeshwar Scuba Diving (2026)",
-    "description": "Analyze the month-by-month weather, visibility, and ocean conditions to choose the perfect time for your dive.",
+    "description": "Explore month-by-month weather, underwater visibility, sea conditions, and active diving seasons at Murudeshwar and Netrani Island to plan ahead.",
     "category": "Season",
     "tags": [
       "Season",
