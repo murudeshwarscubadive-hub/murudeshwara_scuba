@@ -25,6 +25,54 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "scuba-diving-near-goa-netrani-island",
+    "title": "Scuba Diving Near Goa: Discover Another Underwater Adventure in Karnataka",
+    "metaTitle": "Scuba Diving Near Goa: Netrani Island Karnataka Guide",
+    "subtitle": "Looking for scuba diving near Goa? Explore Netrani Island in Karnataka with Goa vs Netrani tips, road or rail travel, beginner rules, season info and FAQs.",
+    "description": "Looking for scuba diving near Goa? Explore Netrani Island in Karnataka with Goa vs Netrani tips, road or rail travel, beginner rules, season info and FAQs.",
+    "category": "Travel Guide",
+    "tags": [
+      "scuba diving near goa",
+      "goa to netrani scuba diving",
+      "netrani island scuba diving",
+      "scuba diving karnataka",
+      "murudeshwar scuba diving"
+    ],
+    "readTime": "4 min read",
+    "date": "28 Dec 2026",
+    "isoDate": "2026-12-28T10:06:29+05:30",
+    "author": {
+      "name": "Vikram Shenoy",
+      "role": "PADI Master Scuba Diver Trainer",
+      "padiNumber": "PADI MSDT #384192"
+    },
+    "coverImage": "/images/optimized/murudeshwara/netrani_island_sea_diving-1600.webp",
+    "faq": [
+      {
+        "question": "Is Netrani Island near Goa?",
+        "answer": "Netrani Island is off the Karnataka coast near Murudeshwar. It is a separate travel destination from Goa and requires additional travel."
+      },
+      {
+        "question": "Can I travel from Goa to Murudeshwar for scuba diving?",
+        "answer": "Yes. You can plan a road or rail journey to Murudeshwar and arrange an offshore diving excursion after confirming the operator's schedule."
+      },
+      {
+        "question": "Is Netrani suitable for beginner scuba divers?",
+        "answer": "Introductory experiences may be available for beginners. Eligibility depends on the selected programme, medical screening and operator requirements."
+      },
+      {
+        "question": "How long is the boat ride to Netrani?",
+        "answer": "The crossing commonly takes around 60–75 minutes, depending on sea conditions and the vessel."
+      },
+      {
+        "question": "Can I complete the trip in one day from Goa?",
+        "answer": "This depends on your starting location and transport arrangements. For a more relaxed experience, consider staying overnight in Murudeshwar."
+      }
+    ],
+    "content": "Goa is famous for its beaches, coastal scenery and water activities. But travellers exploring India's western coastline may also want to discover other scuba diving destinations beyond Goa.\n\nOne destination worth considering is Netrani Island near Murudeshwar in Karnataka.\n\nLocated in the Arabian Sea, Netrani offers an offshore diving experience where visitors can explore underwater rock formations, reef habitats and marine life.\n\nIf you are searching for **scuba diving near Goa**, this guide explains how Netrani compares as a travel option and how to plan your visit.\n\n## Why Consider Netrani Island?\n\nNetrani Island, also known as Pigeon Island, is located off the Karnataka coast near Murudeshwar.\n\nIts offshore location creates a different experience from ordinary beach sightseeing.\n\nA trip generally involves:\n\n* Travelling to Murudeshwar.\n* Reporting at the selected diving operator's location.\n* Taking a boat towards the island's diving area.\n* Completing the required briefing and equipment preparation.\n* Exploring underwater with appropriate professional guidance.\n\nThe underwater environment may include reef fish, rocky formations and other marine organisms.\n\nMarine-life sightings and visibility vary naturally.\n\n## Goa or Netrani: Which Should You Choose?\n\nThe best destination depends on your location, available time and preferred type of holiday.\n\nGoa may be more convenient if you are already staying there and want to explore nearby activities.\n\nNetrani may be worth considering if you are interested in combining a Karnataka coastal trip with an offshore diving experience.\n\nBefore choosing, compare:\n\n**Travel distance:** Consider the additional journey required to reach Murudeshwar from your current location.\n\n**Available time:** An offshore boat excursion takes several hours, so avoid planning it as a rushed activity.\n\n**Activity details:** Compare what each operator actually provides rather than relying only on advertising descriptions.\n\n**Sea conditions:** Weather and sea conditions can affect all offshore diving activities.\n\n**Total trip cost:** Include road or train travel, accommodation, meals and the diving package.\n\n## How to Reach Netrani from Goa\n\nTravellers from Goa can plan a road or rail journey towards Murudeshwar.\n\nYour actual journey time depends on your starting location, transport service, route and traffic conditions.\n\nIf you are planning a short holiday, consider reaching Murudeshwar the previous day instead of travelling immediately before your diving excursion.\n\nOnce in Murudeshwar, confirm the operator's reporting address and the departure arrangements.\n\nThe boat journey towards Netrani commonly takes around 60–75 minutes, depending on the vessel and sea conditions.\n\n## What Should First-Time Divers Know?\n\nYou do not need to be an experienced diver to enquire about introductory scuba diving.\n\nBeginner programmes generally introduce participants to the equipment and basic underwater procedures before the dive.\n\nA responsible briefing should explain:\n\n* How to breathe through the regulator.\n* How to use the scuba equipment.\n* How to equalise pressure.\n* How to communicate underwater.\n* How to respond when you need assistance.\n\nMedical screening and eligibility requirements must be completed before participation.\n\nAsk questions before entering the water, especially if this is your first experience.\n\n## What Is the Best Time to Visit?\n\nOctober to May is generally a suitable period for planning offshore activities around Murudeshwar and Netrani.\n\nThe monsoon season can bring changing sea conditions and may affect boat operations.\n\nEven within the usual operating period, trips depend on daily weather, wind and waves.\n\nAlways confirm availability before starting your journey from Goa.\n\n## Make Your Karnataka Coastal Trip More Interesting\n\nIf you are travelling to Murudeshwar for Netrani diving, you can also explore the surrounding coastal attractions.\n\nConsider visiting:\n\n* Murudeshwar Temple.\n* The famous Shiva Statue.\n* Murudeshwar Beach.\n* Nearby coastal destinations, depending on your available time.\n\nKeep your diving schedule flexible and avoid making tight travel connections immediately after the boat excursion.\n\n## Frequently Asked Questions\n\n### Is Netrani Island near Goa?\n\nNetrani Island is off the Karnataka coast near Murudeshwar. It is a separate travel destination from Goa and requires additional travel.\n\n### Can I travel from Goa to Murudeshwar for scuba diving?\n\nYes. You can plan a road or rail journey to Murudeshwar and arrange an offshore diving excursion after confirming the operator's schedule.\n\n### Is Netrani suitable for beginner scuba divers?\n\nIntroductory experiences may be available for beginners. Eligibility depends on the selected programme, medical screening and operator requirements.\n\n### How long is the boat ride to Netrani?\n\nThe crossing commonly takes around 60–75 minutes, depending on sea conditions and the vessel.\n\n### Can I complete the trip in one day from Goa?\n\nThis depends on your starting location and transport arrangements. For a more relaxed experience, consider staying overnight in Murudeshwar.\n\n## Explore Beyond Goa\n\nA coastal holiday does not have to end with the beaches you already know.\n\nIf you want to explore another part of the Arabian Sea, Netrani Island near Murudeshwar is worth considering.\n\nPlan your journey carefully, confirm the diving arrangements and make time to enjoy Karnataka's coastline."
+  },
+
+  {
     "slug": "scuba-diving-near-mangalore-netrani-island",
     "title": "Scuba Diving Near Mangalore: Explore the Underwater World at Netrani Island",
     "metaTitle": "Scuba Diving Near Mangalore: Netrani Island Guide",
