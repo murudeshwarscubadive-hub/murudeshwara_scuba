@@ -25,6 +25,54 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "scuba-diving-near-mangalore-netrani-island",
+    "title": "Scuba Diving Near Mangalore: Explore the Underwater World at Netrani Island",
+    "metaTitle": "Scuba Diving Near Mangalore: Netrani Island Guide",
+    "subtitle": "Planning scuba diving near Mangalore? Explore Netrani Island near Murudeshwar with travel stages, boat ride info, beginner rules, season tips and FAQs.",
+    "description": "Planning scuba diving near Mangalore? Explore Netrani Island near Murudeshwar with travel stages, boat ride info, beginner rules, season tips and FAQs.",
+    "category": "Travel Guide",
+    "tags": [
+      "scuba diving near mangalore",
+      "mangalore to netrani scuba diving",
+      "netrani island scuba diving",
+      "murudeshwar scuba diving",
+      "scuba diving karnataka"
+    ],
+    "readTime": "4 min read",
+    "date": "28 Dec 2026",
+    "isoDate": "2026-12-28T10:06:15+05:30",
+    "author": {
+      "name": "Vikram Shenoy",
+      "role": "PADI Master Scuba Diver Trainer",
+      "padiNumber": "PADI MSDT #384192"
+    },
+    "coverImage": "/images/optimized/murudeshwara/scuba_diving_near_murudeshwar.webp",
+    "faq": [
+      {
+        "question": "Is there scuba diving near Mangalore?",
+        "answer": "Netrani Island near Murudeshwar is one of the offshore scuba diving destinations that travellers from Mangalore can consider."
+      },
+      {
+        "question": "How far is Netrani Island from Murudeshwar?",
+        "answer": "The island is approximately 19 kilometres offshore. The boat journey commonly takes around 60–75 minutes, depending on conditions."
+      },
+      {
+        "question": "Can beginners try scuba diving at Netrani?",
+        "answer": "Beginners can enquire about introductory diving programmes. Participation depends on medical fitness, eligibility requirements and the operator's procedures."
+      },
+      {
+        "question": "What is the best season for scuba diving near Mangalore?",
+        "answer": "October to May is generally a suitable planning period, but actual operations depend on daily sea and weather conditions."
+      },
+      {
+        "question": "Should I stay overnight in Murudeshwar?",
+        "answer": "Staying overnight can make the trip more comfortable, especially if you are travelling from Mangalore and want flexibility in your schedule."
+      }
+    ],
+    "content": "Mangalore is known for its beaches, coastal food and beautiful Arabian Sea views. But if you are looking for something more adventurous during your coastal holiday, scuba diving is an experience worth considering.\n\nFor travellers searching for **scuba diving near Mangalore**, Netrani Island near Murudeshwar is an interesting destination to explore. Located offshore in the Arabian Sea, Netrani offers opportunities to discover underwater rock formations, reef habitats and marine life.\n\nThis guide explains how to plan a scuba diving trip from Mangalore, what to expect and what to consider before booking.\n\n## Where Can You Go Scuba Diving Near Mangalore?\n\nOne destination to consider is Netrani Island, located approximately 19 kilometres offshore from Murudeshwar in Karnataka.\n\nUnlike beach activities that take place close to the mainland, reaching Netrani requires a boat journey across the Arabian Sea.\n\nThe underwater surroundings make it an attractive destination for people interested in exploring marine environments.\n\nVisitors may encounter reef fish, rocky underwater formations and other marine organisms. Actual sightings depend on the dive site and natural conditions.\n\n## How to Plan a Scuba Diving Trip from Mangalore\n\nA trip from Mangalore requires some travel planning because the diving location is not directly beside the city.\n\nYou can plan your journey in three stages.\n\n### 1. Travel from Mangalore to Murudeshwar\n\nMurudeshwar can be reached from Mangalore by road or train. Your travel time will depend on your starting point, transport choice and traffic or railway schedule.\n\nIf you are travelling specifically for scuba diving, consider reaching Murudeshwar a day earlier. This gives you more flexibility if your journey is delayed.\n\n### 2. Report at the diving operator's location\n\nBefore travelling, confirm the exact reporting address and reporting time with your selected operator.\n\nAsk about the package inclusions, medical screening, equipment, boat transportation and cancellation arrangements.\n\n### 3. Travel by boat to Netrani Island\n\nThe offshore crossing commonly takes around 60–75 minutes, depending on the vessel and sea conditions.\n\nThe boat journey is part of the overall experience. Follow the crew's instructions and use the provided safety equipment.\n\n## Is Netrani Scuba Diving Suitable for Beginners?\n\nIntroductory scuba diving experiences are designed to introduce beginners to underwater breathing and scuba equipment.\n\nYou do not necessarily need previous diving experience to enquire about an introductory programme.\n\nBefore participating, confirm the operator's eligibility rules, swimming requirements and medical screening process.\n\nDuring your briefing, pay attention to equipment use, underwater communication, equalisation and safety instructions.\n\nNever hesitate to tell the dive professional if you feel uncomfortable.\n\n## What Can You Experience Underwater?\n\nThe underwater environment around Netrani can include rocky formations, reef habitats and different kinds of marine life.\n\nDepending on the conditions, you may observe:\n\n* Schools of reef fish.\n* Colourful tropical fish.\n* Coral and other reef organisms.\n* Moray eels and other marine animals.\n* Interesting underwater rock formations.\n\nRemember that marine life is wild. No operator can guarantee a particular animal sighting or underwater visibility.\n\n## When Should You Plan Your Trip?\n\nOctober to May is generally a suitable period to plan offshore diving activities around this part of Karnataka.\n\nWeather, wind and sea conditions can change, even during the usual operating season. Monsoon conditions may disrupt or limit boat operations.\n\nConfirm trip availability before travelling from Mangalore.\n\n## Useful Tips Before Booking\n\n* Ask for the complete package price and inclusions.\n* Confirm the reporting location and time.\n* Share relevant medical information honestly.\n* Check the operator's safety briefing and supervision arrangements.\n* Ask what happens if sea conditions prevent departure.\n* Allow enough time for the return journey.\n* Avoid scheduling a flight immediately after diving without following recognised flying-after-diving guidance.\n\n## Combine Your Diving Trip with a Murudeshwar Visit\n\nIf you are travelling from Mangalore, you can make your trip more enjoyable by spending time exploring Murudeshwar.\n\nSome popular attractions include Murudeshwar Temple, the Shiva Statue and Murudeshwar Beach.\n\nYou can plan sightseeing around your diving schedule, leaving enough time for the offshore excursion and return journey.\n\n## Frequently Asked Questions\n\n### Is there scuba diving near Mangalore?\n\nNetrani Island near Murudeshwar is one of the offshore scuba diving destinations that travellers from Mangalore can consider.\n\n### How far is Netrani Island from Murudeshwar?\n\nThe island is approximately 19 kilometres offshore. The boat journey commonly takes around 60–75 minutes, depending on conditions.\n\n### Can beginners try scuba diving at Netrani?\n\nBeginners can enquire about introductory diving programmes. Participation depends on medical fitness, eligibility requirements and the operator's procedures.\n\n### What is the best season for scuba diving near Mangalore?\n\nOctober to May is generally a suitable planning period, but actual operations depend on daily sea and weather conditions.\n\n### Should I stay overnight in Murudeshwar?\n\nStaying overnight can make the trip more comfortable, especially if you are travelling from Mangalore and want flexibility in your schedule.\n\n## Plan Your Netrani Diving Experience\n\nIf you are searching for scuba diving near Mangalore, consider including Netrani Island in your Karnataka coastal travel plans.\n\nPrepare in advance, confirm the latest trip information and choose an operator that explains its safety procedures and package inclusions clearly.\n\nExplore the available scuba diving experience from Murudeshwar before planning your visit."
+  },
+
+  {
     "slug": "netrani-scuba-dive-what-to-expect",
     "title": "Netrani Scuba Dive: What to Expect Before Your First Underwater Adventure",
     "metaTitle": "Netrani Scuba Dive: What to Expect on Your First Dive",
